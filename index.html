@@ -1,0 +1,2939 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title id="docTitle">Wedding Invitation — Cordially Invited</title>
+
+  <!-- Open Graph / WhatsApp Link Preview Metadata -->
+  <meta property="og:type" content="website" />
+  <meta id="metaOgTitle" property="og:title" content="Wedding Invitation — You Are Cordially Invited!" />
+  <meta id="metaOgDesc" property="og:description" content="Tap the golden wax seal to open your personalized wedding invitation & confirm your RSVP." />
+  <meta id="metaOgImage" property="og:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Google Fonts: Great Vibes (Calligraphy), Cormorant Garamond (Serif), Montserrat (UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            script: ['"Great Vibes"', 'cursive'],
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Montserrat"', 'sans-serif'],
+          },
+          colors: {
+            dustyPink: '#D4A3A8',
+            dustyPinkDeep: '#C99398',
+            cream: '#FDFBF7',
+            creamWarm: '#F7F1EB',
+            maroon: '#5C1E26',
+            maroonDark: '#421218',
+            gold: '#D4AF37',
+            goldLight: '#F3E5AB',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --env-primary: #D4A3A8;
+      --env-secondary: #C99398;
+      --env-lining: #8C4A52;
+      --bg-cream: #FDFBF7;
+      --brand-maroon: #5C1E26;
+      --brand-maroon-dark: #421218;
+      --brand-gold: #D4AF37;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at top, #2B171B 0%, #150A0C 100%);
+      font-family: 'Cormorant Garamond', serif;
+      color: #5C1E26;
+      min-height: 100dvh;
+      overflow-x: hidden;
+    }
+
+    /* Smooth Custom Scrollbar */
+    .card-scroll::-webkit-scrollbar,
+    .studio-scroll::-webkit-scrollbar {
+      width: 5px;
+    }
+    .card-scroll::-webkit-scrollbar-track,
+    .studio-scroll::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .card-scroll::-webkit-scrollbar-thumb,
+    .studio-scroll::-webkit-scrollbar-thumb {
+      background: rgba(92, 30, 38, 0.28);
+      border-radius: 99px;
+    }
+
+    /* Embossed Dusty Pink Floral Damask Paper Texture */
+    .embossed-dusty-paper {
+      background-color: var(--env-primary);
+      background-image:
+        radial-gradient(circle at 25% 20%, rgba(255, 255, 255, 0.28) 0%, transparent 55%),
+        radial-gradient(circle at 80% 85%, rgba(66, 18, 24, 0.16) 0%, transparent 60%),
+        url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.26' stroke-width='1.15'%3E%3Cpath d='M60 15 C68 28, 82 28, 90 15 C82 32, 95 45, 110 40 C95 52, 95 68, 110 80 C95 75, 82 88, 90 105 C82 92, 68 92, 60 105 C52 92, 38 92, 30 105 C38 88, 25 75, 10 80 C25 68, 25 52, 10 40 C25 45, 38 32, 30 15 C38 28, 52 28, 60 15 Z'/%3E%3Ccircle cx='60' cy='60' r='14'/%3E%3Ccircle cx='60' cy='60' r='5'/%3E%3Cpath d='M60 0 L60 15 M60 105 L60 120 M0 60 L15 60 M105 60 L120 60'/%3E%3Cpath d='M18 18 C28 24, 24 34, 15 30 M102 18 C92 24, 96 34, 105 30 M18 102 C28 96, 24 86, 15 90 M102 102 C92 96, 96 86, 105 90'/%3E%3C/g%3E%3Cg fill='none' stroke='%23421218' stroke-opacity='0.11' stroke-width='1'%3E%3Cpath d='M61 16 C69 29, 83 29, 91 16 C83 33, 96 46, 111 41 C96 53, 96 69, 111 81 C96 76, 83 89, 91 106 C83 93, 69 93, 61 106 C53 93, 39 93, 31 106 C39 89, 26 76, 11 81 C26 69, 26 53, 11 41 C26 46, 39 33, 31 16 C39 29, 53 29, 61 16 Z'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* Clean Off-White / Cream Fine Paper Texture */
+    .cream-paper {
+      background-color: var(--bg-cream);
+      background-image:
+        radial-gradient(rgba(92, 30, 38, 0.03) 1px, transparent 0),
+        radial-gradient(rgba(212, 175, 55, 0.05) 1px, transparent 0);
+      background-size: 24px 24px;
+      background-position: 0 0, 12px 12px;
+    }
+
+    /* 3D Envelope Stage & Golden Light Burst */
+    .envelope-stage {
+      perspective: 1600px;
+      transform-style: preserve-3d;
+      transition: opacity 0.85s ease-out 0.9s, visibility 0.85s linear 0.9s;
+    }
+    .envelope-stage.opened {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .envelope-cavity {
+      background: linear-gradient(180deg, #4A1C23 0%, #783A43 50%, #9E5A63 100%);
+      box-shadow: inset 0 20px 40px rgba(0, 0, 0, 0.5);
+    }
+    .flap-top-wrapper {
+      transform-origin: top center;
+      transform-style: preserve-3d;
+      transition: transform 1.05s cubic-bezier(0.55, 0.055, 0.675, 0.19);
+      z-index: 30;
+      filter: drop-shadow(0 14px 22px rgba(40, 10, 15, 0.35));
+    }
+    .envelope-stage.opening .flap-top-wrapper {
+      transform: rotateX(180deg);
+    }
+    .flap-face-front, .flap-face-back {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .flap-face-back {
+      transform: rotateX(180deg);
+    }
+    .flap-bottom-wrapper {
+      z-index: 22;
+      transition: transform 1.05s cubic-bezier(0.645, 0.045, 0.355, 1) 0.25s, opacity 0.8s ease 0.45s;
+      filter: drop-shadow(0 -8px 16px rgba(40, 10, 15, 0.18));
+    }
+    .envelope-stage.opening .flap-bottom-wrapper {
+      transform: translateY(35%) scale(1.06);
+      opacity: 0;
+    }
+
+    /* Gold Wax Seal */
+    .wax-seal-btn {
+      background: radial-gradient(circle at 32% 28%, #FFF8D6 0%, #E7C466 28%, #C4932F 68%, #885D11 100%);
+      box-shadow:
+        0 12px 28px rgba(48, 22, 8, 0.52),
+        inset 0 2px 5px rgba(255, 255, 255, 0.9),
+        inset 0 -5px 10px rgba(88, 52, 6, 0.75),
+        0 0 0 5px rgba(212, 175, 55, 0.35);
+      transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.35s ease;
+      z-index: 40;
+    }
+    .wax-seal-btn:hover { transform: translate(-50%, -50%) scale(1.07); }
+    .wax-seal-btn:active { transform: translate(-50%, -50%) scale(0.95); }
+    .envelope-stage.opening .wax-seal-btn {
+      transform: translate(-50%, -70%) scale(0.75);
+      opacity: 0;
+      pointer-events: none;
+    }
+    .wax-seal-ring {
+      border: 1.5px solid rgba(105, 68, 10, 0.5);
+      box-shadow: inset 0 2px 5px rgba(85, 50, 5, 0.55), 0 1px 1px rgba(255, 250, 215, 0.8);
+    }
+
+    /* Golden Light Burst */
+    .golden-light-burst {
+      background: radial-gradient(circle,
+        rgba(255, 253, 240, 1) 0%,
+        rgba(255, 236, 179, 0.94) 24%,
+        rgba(212, 175, 55, 0.55) 50%,
+        rgba(255, 255, 255, 0) 76%);
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.15);
+      transition: transform 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.25s, opacity 0.95s ease-out 0.25s;
+      pointer-events: none;
+      z-index: 35;
+    }
+    .envelope-stage.opening .golden-light-burst {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(3.5);
+    }
+
+    /* Hero Archway */
+    .hero-courtyard-bg {
+      background:
+        linear-gradient(180deg, rgba(18, 10, 14, 0.72) 0%, rgba(34, 15, 22, 0.52) 45%, rgba(20, 9, 13, 0.88) 100%),
+        radial-gradient(ellipse at 50% 35%, rgba(212, 175, 55, 0.28) 0%, transparent 65%),
+        linear-gradient(135deg, #1E1624 0%, #44212B 52%, #241016 100%);
+    }
+
+    /* Animated Gold-Rimmed Guest Name Chip */
+    @keyframes chipFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes shimmerSweep {
+      0% { transform: translateX(-130%) skewX(-20deg); }
+      100% { transform: translateX(230%) skewX(-20deg); }
+    }
+    .guest-chip-float {
+      animation: chipFloat 3.4s ease-in-out infinite;
+    }
+    .guest-chip-shimmer::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; width: 45%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 248, 220, 0.45), transparent);
+      animation: shimmerSweep 3.2s infinite ease-in-out;
+    }
+
+    /* Floating Rose Petals & Confetti */
+    @keyframes floatPetal {
+      0% { transform: translateY(-10%) translateX(0) rotate(0deg); opacity: 0; }
+      15% { opacity: 0.88; }
+      85% { opacity: 0.78; }
+      100% { transform: translateY(110vh) translateX(35px) rotate(360deg); opacity: 0; }
+    }
+    .petal {
+      position: absolute;
+      top: -20px;
+      pointer-events: none;
+      animation: floatPetal linear infinite;
+      z-index: 15;
+    }
+
+    @keyframes gentleBounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(6px); }
+    }
+    .animate-scroll-cue { animation: gentleBounce 2.2s infinite ease-in-out; }
+
+    @keyframes sealPulse {
+      0%, 100% { box-shadow: 0 12px 28px rgba(48,22,8,0.5), inset 0 2px 5px rgba(255,255,255,0.9), 0 0 0 4px rgba(212,175,55,0.32); }
+      50% { box-shadow: 0 14px 36px rgba(212,175,55,0.68), inset 0 2px 6px rgba(255,255,255,1), 0 0 0 10px rgba(212,175,55,0.16); }
+    }
+    .wax-seal-pulse { animation: sealPulse 3s infinite ease-in-out; }
+
+    .heart-shadow { filter: drop-shadow(0 10px 22px rgba(92, 30, 38, 0.22)); }
+
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    .reveal-section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Full-Screen Customizer Studio Layout */
+    #customizerStudio {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100dvh;
+      z-index: 90;
+      background-color: #FDFBF7;
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    #customizerStudio.open {
+      display: flex !important;
+    }
+    .studio-scroll {
+      flex: 1 1 auto;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior: contain;
+      padding-bottom: 130px;
+    }
+  </style>
+</head>
+<body class="flex flex-col items-center justify-center sm:py-5">
+
+  <!-- Floating Bottom-Right Studio & Quick Share Controls (ADMIN ONLY) -->
+  <div id="adminFloatingBar" style="display: none;" class="fixed bottom-4 right-4 z-[80] flex items-center gap-2 bg-maroonDark/95 backdrop-blur-md text-cream px-3.5 py-2.5 rounded-full shadow-2xl border border-gold/60 font-sans text-[11px]">
+    <button type="button" onclick="openCustomizerStudio('couple')" class="flex items-center gap-1.5 font-semibold text-goldLight hover:text-white transition cursor-pointer">
+      <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5 text-gold"></i>
+      <span>Customize Studio</span>
+    </button>
+    <span class="text-gold/40">|</span>
+    <button type="button" onclick="openCustomizerStudio('whatsapp')" class="flex items-center gap-1 font-semibold text-emerald-300 hover:text-emerald-200 transition cursor-pointer">
+      <i data-lucide="send" class="w-3.5 h-3.5"></i>
+      <span>Send Invite</span>
+    </button>
+    <span class="text-gold/40">|</span>
+    <button type="button" onclick="exitAdminMode()" title="Preview Guest View" class="flex items-center gap-1 font-semibold text-dustyPink hover:text-white transition cursor-pointer">
+      <i data-lucide="eye-off" class="w-3.5 h-3.5"></i>
+      <span>Guest View</span>
+    </button>
+  </div>
+
+  <!-- Admin PIN Unlock Modal -->
+  <div id="adminPinModal" style="display: none;" class="fixed inset-0 z-[95] bg-black/75 backdrop-blur-sm items-center justify-center p-4 font-sans">
+    <div class="bg-cream w-full max-w-xs rounded-2xl p-5 border-2 border-gold shadow-2xl text-maroon space-y-4">
+      <div class="flex items-center justify-between border-b border-dustyPink/50 pb-2.5">
+        <div class="flex items-center gap-2">
+          <i data-lucide="lock" class="w-4 h-4 text-maroon"></i>
+          <h3 class="font-bold text-sm">Admin Unlock</h3>
+        </div>
+        <button type="button" onclick="closeAdminPinModal()" class="text-maroon/70 hover:text-maroon cursor-pointer">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <p class="text-[11px] text-maroon/80 leading-snug">
+        Enter your Admin PIN to access the Customizer Studio &amp; WhatsApp Invite Sender.
+      </p>
+      <form onsubmit="handleAdminPinSubmit(event)" class="space-y-3">
+        <input type="password" id="adminPinInput" inputmode="numeric" maxlength="10" required placeholder="Enter PIN (default: 1234)"
+          class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-white text-center text-sm font-bold tracking-widest outline-none focus:border-maroon" />
+        <button type="submit" class="w-full py-2.5 rounded-xl bg-maroon hover:bg-maroonDark text-cream font-bold text-xs uppercase tracking-wider shadow cursor-pointer">
+          Unlock Admin Mode
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed top-5 left-1/2 -translate-x-1/2 z-[100] bg-maroonDark/95 text-goldLight border border-gold/60 px-5 py-2.5 rounded-full shadow-2xl font-sans text-xs font-medium tracking-wide opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-2">
+    <i data-lucide="sparkles" class="w-4 h-4 text-gold"></i>
+    <span id="toastMsg">Saved!</span>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- VERTICAL MOBILE-FIRST INVITATION VIEWPORT                 -->
+  <!-- ========================================================= -->
+  <div id="invitationViewport" class="relative w-full sm:w-[430px] h-[100dvh] sm:h-[860px] sm:rounded-[38px] overflow-hidden shadow-[0_28px_75px_rgba(0,0,0,0.72)] sm:border-[6px] sm:border-[#3A191E] bg-cream flex flex-col">
+
+    <!-- Top-Right Subtle Background Music Toggle Icon -->
+    <div class="absolute top-4 right-4 z-40">
+      <button id="musicToggleBtn" type="button" onclick="toggleMusic()" aria-label="Toggle Background Music" title="Toggle Romantic Piano Music"
+        class="w-10 h-10 rounded-full bg-cream/90 backdrop-blur-md shadow-md border border-gold/60 flex items-center justify-center text-maroon hover:scale-105 transition cursor-pointer">
+        <i id="musicIconOff" data-lucide="volume-x" class="w-4 h-4"></i>
+        <i id="musicIconOn" data-lucide="volume-2" class="w-4 h-4 hidden text-gold"></i>
+      </button>
+    </div>
+
+    <!-- Bottom-Left Subtle Replay Envelope Pill -->
+    <button id="replayEnvelopeBtn" type="button" onclick="closeEnvelope()" class="opacity-0 pointer-events-none transition-opacity duration-500 fixed sm:absolute bottom-5 left-4 z-40 px-3.5 py-1.5 rounded-full bg-cream/90 backdrop-blur-md shadow-md border border-dustyPink flex items-center gap-1.5 text-maroon hover:bg-white font-sans text-[11px] font-medium cursor-pointer">
+      <i data-lucide="rotate-ccw" class="w-3 h-3"></i>
+      <span>Replay</span>
+    </button>
+
+    <!-- ======================================================= -->
+    <!-- SECTION 1: INTERACTIVE ENVELOPE OPENING SCREEN          -->
+    <!-- ======================================================= -->
+    <div id="envelopeStage" class="envelope-stage absolute inset-0 z-30 overflow-hidden select-none embossed-dusty-paper">
+
+      <!-- Personalized Guest Chip on Envelope Cover (Visible when ?guest= is present) -->
+      <div id="envelopeGuestBadgeWrap" class="hidden absolute top-14 inset-x-0 z-40 flex justify-center px-4 pointer-events-none">
+        <div class="guest-chip-float guest-chip-shimmer relative overflow-hidden px-4 py-1.5 rounded-full bg-maroonDark/90 backdrop-blur-md border border-gold shadow-xl">
+          <div class="flex items-center gap-1.5 font-sans text-[11px] font-semibold tracking-wide text-goldLight">
+            <span class="text-gold">✨</span>
+            <span id="envelopeGuestChipText">Specially Invited: Honored Guest</span>
+            <span class="text-gold">✨</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Inner Dark Maroon-Rose Cavity -->
+      <div class="envelope-cavity absolute inset-x-0 top-0 h-[55%] z-10"></div>
+
+      <!-- Golden Light Burst Flare -->
+      <div class="golden-light-burst absolute left-1/2 top-[48%] w-[340px] h-[340px] rounded-full"></div>
+
+      <!-- Left & Right Side Pocket Folds -->
+      <svg viewBox="0 0 430 860" preserveAspectRatio="none" class="absolute inset-0 w-full h-full z-15 pointer-events-none">
+        <polygon points="0,240 215,435 0,630" fill="rgba(66,18,24,0.07)" stroke="rgba(255,255,255,0.24)" stroke-width="1" />
+        <polygon points="430,240 215,435 430,630" fill="rgba(66,18,24,0.09)" stroke="rgba(255,255,255,0.24)" stroke-width="1" />
+      </svg>
+
+      <!-- Bottom Upward V-Flap + Embossed Crest -->
+      <div class="flap-bottom-wrapper absolute inset-x-0 bottom-0 h-[62%] flex flex-col items-center justify-end pb-14 px-6 text-center">
+        <svg viewBox="0 0 430 530" preserveAspectRatio="none" class="absolute inset-0 w-full h-full pointer-events-none">
+          <defs>
+            <pattern id="embossBottomPattern" width="120" height="120" patternUnits="userSpaceOnUse">
+              <rect width="120" height="120" fill="var(--env-primary)" />
+              <g fill="none" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1.15">
+                <path d="M60 15 C68 28, 82 28, 90 15 C82 32, 95 45, 110 40 C95 52, 95 68, 110 80 C95 75, 82 88, 90 105 C82 92, 68 92, 60 105 C52 92, 38 92, 30 105 C38 88, 25 75, 10 80 C25 68, 25 52, 10 40 C25 45, 38 32, 30 15 C38 28, 52 28, 60 15 Z"/>
+                <circle cx="60" cy="60" r="14"/>
+              </g>
+            </pattern>
+          </defs>
+          <path d="M0,195 L195,22 Q215,5 235,22 L430,195 L430,530 L0,530 Z" fill="url(#embossBottomPattern)" />
+          <path d="M0,195 L195,22 Q215,5 235,22 L430,195" fill="none" stroke="rgba(255,255,255,0.48)" stroke-width="1.5" />
+          <path d="M0,197 L195,24 Q215,7 235,24 L430,197" fill="none" stroke="rgba(92,30,38,0.15)" stroke-width="1" />
+        </svg>
+
+        <div class="relative z-10 flex flex-col items-center">
+          <svg width="165" height="28" viewBox="0 0 165 28" class="mb-2 opacity-85">
+            <path d="M10,18 Q48,18 68,10 Q77,6 82.5,14 Q88,6 97,10 Q117,18 155,18" fill="none" stroke="#5C1E26" stroke-width="1.25" />
+            <circle cx="82.5" cy="7" r="2.2" fill="#5C1E26" />
+            <path d="M42,22 Q82.5,14 123,22" fill="none" stroke="#5C1E26" stroke-width="0.85" opacity="0.75" />
+          </svg>
+          <p id="dispEnvelopeSubtitle" class="font-serif uppercase tracking-[0.26em] text-[13.5px] font-bold text-maroon drop-shadow-[0_1px_0_rgba(255,255,255,0.55)]">
+            YOU ARE INVITED
+          </p>
+          <svg width="115" height="18" viewBox="0 0 115 18" class="mt-2 opacity-75">
+            <path d="M15,6 Q57.5,15 100,6" fill="none" stroke="#5C1E26" stroke-width="1" />
+            <circle cx="57.5" cy="11" r="1.8" fill="#5C1E26" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Top Downward V-Flap -->
+      <div class="flap-top-wrapper absolute inset-x-0 top-0 h-[55%]">
+        <div class="flap-face-front absolute inset-0 w-full h-full">
+          <svg viewBox="0 0 430 475" preserveAspectRatio="none" class="w-full h-full">
+            <defs>
+              <pattern id="embossTopPattern" width="120" height="120" patternUnits="userSpaceOnUse">
+                <rect width="120" height="120" fill="var(--env-primary)" />
+                <g fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.15">
+                  <path d="M60 15 C68 28, 82 28, 90 15 C82 32, 95 45, 110 40 C95 52, 95 68, 110 80 C95 75, 82 88, 90 105 C82 92, 68 92, 60 105 C52 92, 38 92, 30 105 C38 88, 25 75, 10 80 C25 68, 25 52, 10 40 C25 45, 38 32, 30 15 C38 28, 52 28, 60 15 Z"/>
+                  <circle cx="60" cy="60" r="14"/>
+                </g>
+              </pattern>
+            </defs>
+            <path d="M0,0 L430,0 L430,275 L235,446 Q215,462 195,446 L0,275 Z" fill="url(#embossTopPattern)" />
+            <path d="M4,273 L196,442 Q215,457 234,442 L426,273" fill="none" stroke="rgba(255,255,255,0.52)" stroke-width="1.5" />
+            <path d="M4,275 L196,444 Q215,459 234,444 L426,275" fill="none" stroke="rgba(92,30,38,0.16)" stroke-width="1" />
+          </svg>
+        </div>
+        <div class="flap-face-back absolute inset-0 w-full h-full">
+          <svg viewBox="0 0 430 475" preserveAspectRatio="none" class="w-full h-full">
+            <path d="M0,0 L430,0 L430,275 L235,446 Q215,462 195,446 L0,275 Z" fill="var(--env-lining)" />
+            <path d="M8,271 L197,438 Q215,452 233,438 L422,271" fill="none" stroke="rgba(212,175,55,0.55)" stroke-width="1.3" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Shiny Gold Wax Stamp ('Tap to Open') -->
+      <button type="button" onclick="openEnvelope()" aria-label="Tap to Open Invitation" class="wax-seal-btn wax-seal-pulse absolute left-1/2 top-[51%] -translate-x-1/2 -translate-y-1/2 w-[100px] h-[100px] rounded-full flex items-center justify-center cursor-pointer">
+        <div class="wax-seal-ring w-[82px] h-[82px] rounded-full flex flex-col items-center justify-center text-center px-1">
+          <span class="font-serif italic font-bold text-[#4D2F05] text-[15.5px] leading-tight tracking-wide drop-shadow-[0_1px_0_rgba(255,250,210,0.85)]">
+            Tap to<br>Open
+          </span>
+        </div>
+      </button>
+    </div>
+
+    <!-- ======================================================= -->
+    <!-- SCROLLABLE INVITATION BODY                              -->
+    <!-- ======================================================= -->
+    <div id="cardScrollContainer" class="card-scroll relative w-full h-full overflow-y-auto overflow-x-hidden cream-paper scroll-smooth">
+
+      <!-- Floating Rose Petals Overlay -->
+      <div id="petalsContainer" class="pointer-events-none fixed inset-0 sm:absolute overflow-hidden z-20"></div>
+
+      <!-- ===================================================== -->
+      <!-- SECTION 2: HERO SECTION (Dark Floral Courtyard Arch)  -->
+      <!-- ===================================================== -->
+      <section class="relative min-h-[94%] w-full flex flex-col items-center justify-between text-center text-cream px-6 pt-12 pb-8 hero-courtyard-bg overflow-hidden">
+        <!-- Decorative Gold & Floral Archway SVG -->
+        <svg viewBox="0 0 430 820" preserveAspectRatio="none" class="absolute inset-0 w-full h-full pointer-events-none opacity-75">
+          <defs>
+            <radialGradient id="courtyardGlow" cx="50%" cy="40%" r="55%">
+              <stop offset="0%" stop-color="#F3E5AB" stop-opacity="0.34" />
+              <stop offset="60%" stop-color="#D4AF37" stop-opacity="0.10" />
+              <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <rect width="430" height="820" fill="url(#courtyardGlow)" />
+          <path d="M26,820 L26,230 C26,102 108,38 215,38 C322,38 404,102 404,230 L404,820" fill="none" stroke="#D4AF37" stroke-width="1.3" stroke-opacity="0.65" />
+          <path d="M36,820 L36,235 C36,115 114,50 215,50 C316,50 394,115 394,235 L394,820" fill="none" stroke="#F3E5AB" stroke-width="0.7" stroke-dasharray="4 4" stroke-opacity="0.5" />
+          <g fill="#D4A3A8" fill-opacity="0.38">
+            <circle cx="50" cy="150" r="28" /><circle cx="78" cy="116" r="22" /><circle cx="42" cy="195" r="18" />
+            <circle cx="380" cy="150" r="28" /><circle cx="352" cy="116" r="22" /><circle cx="388" cy="195" r="18" />
+          </g>
+          <g fill="#FDFBF7" fill-opacity="0.28">
+            <circle cx="64" cy="134" r="14" /><circle cx="366" cy="134" r="14" /><circle cx="215" cy="40" r="13" />
+          </g>
+        </svg>
+
+        <!-- Top Animated Guest Name Chip + Gold Serif Intro -->
+        <div class="relative z-10 w-full flex flex-col items-center mt-2">
+          <!-- Animated Gold-Rimmed Guest Name Chip -->
+          <div id="guestWelcomeChip" class="hidden guest-chip-float guest-chip-shimmer relative overflow-hidden mb-3.5 px-4 py-1.5 rounded-full bg-maroonDark/85 backdrop-blur-md border border-gold shadow-[0_6px_22px_rgba(0,0,0,0.45)]">
+            <div class="flex items-center gap-1.5 font-sans text-[11px] font-semibold tracking-wide text-goldLight">
+              <span class="text-gold">✨</span>
+              <span id="guestChipText">Specially Invited: Honored Guest &amp; Family</span>
+              <span class="text-gold">✨</span>
+            </div>
+          </div>
+
+          <div class="w-7 h-7 mx-auto mb-2.5 rounded-full bg-gold/20 backdrop-blur-sm flex items-center justify-center border border-gold/50">
+            <span class="text-goldLight text-xs">♥</span>
+          </div>
+
+          <p id="dispHeroIntro" class="font-serif italic text-[16.5px] text-goldLight tracking-wide leading-relaxed max-w-[290px] mx-auto">
+            We are honored to welcome you to the Wedding ceremony of
+          </p>
+        </div>
+
+        <!-- Center Couple(s) Calligraphy & Credentials -->
+        <div class="relative z-10 my-auto py-3 w-full">
+          <!-- Couple 1 -->
+          <div id="heroCouple1">
+            <h1 id="dispGroom1Name" class="font-script text-[60px] leading-none text-goldLight drop-shadow-[0_4px_16px_rgba(0,0,0,0.55)]">
+              Groom Name
+            </h1>
+            <p id="dispGroom1Parents" class="font-serif italic text-[13.5px] text-cream/95 mt-1.5">
+              Son of Respected Parents
+            </p>
+            <p id="dispGroom1Title" class="font-serif italic text-[12.5px] text-dustyPink leading-snug mt-0.5">
+              Qualification &amp; Profession
+            </p>
+
+            <div class="font-script text-[34px] text-gold my-2 leading-none">&amp;</div>
+
+            <h1 id="dispBride1Name" class="font-script text-[60px] leading-none text-goldLight drop-shadow-[0_4px_16px_rgba(0,0,0,0.55)]">
+              Bride Name
+            </h1>
+            <p id="dispBride1Parents" class="font-serif italic text-[13.5px] text-cream/95 mt-1.5">
+              Daughter of Respected Parents
+            </p>
+            <p id="dispBride1Title" class="font-serif italic text-[12.5px] text-dustyPink leading-snug mt-0.5">
+              Qualification &amp; Profession
+            </p>
+          </div>
+
+          <!-- Double Wedding Couple 2 -->
+          <div id="heroCouple2Wrapper" class="hidden mt-5 pt-4 border-t border-gold/35">
+            <span class="inline-block px-3 py-0.5 rounded-full bg-gold/20 border border-gold/45 font-sans text-[9px] uppercase tracking-[0.22em] text-goldLight mb-2">
+              Together With
+            </span>
+            <h2 id="dispGroom2Name" class="font-script text-[48px] leading-none text-goldLight drop-shadow-[0_4px_14px_rgba(0,0,0,0.55)]">
+              Second Groom
+            </h2>
+            <p id="dispGroom2Parents" class="font-serif italic text-[12.5px] text-cream/95 mt-1">
+              Son of Respected Parents
+            </p>
+            <p id="dispGroom2Title" class="font-serif italic text-[11.5px] text-dustyPink leading-snug">
+              Profession
+            </p>
+
+            <div class="font-script text-[26px] text-gold my-1 leading-none">&amp;</div>
+
+            <h2 id="dispBride2Name" class="font-script text-[48px] leading-none text-goldLight drop-shadow-[0_4px_14px_rgba(0,0,0,0.55)]">
+              Second Bride
+            </h2>
+            <p id="dispBride2Parents" class="font-serif italic text-[12.5px] text-cream/95 mt-1">
+              Daughter of Respected Parents
+            </p>
+            <p id="dispBride2Title" class="font-serif italic text-[11.5px] text-dustyPink leading-snug">
+              Profession
+            </p>
+          </div>
+        </div>
+
+        <!-- Bottom 'SCROLL' Indicator -->
+        <div class="relative z-10 flex flex-col items-center text-goldLight/90 animate-scroll-cue cursor-pointer" onclick="document.getElementById('welcomeSection').scrollIntoView({behavior:'smooth'})">
+          <span class="font-sans text-[9px] font-semibold tracking-[0.3em] uppercase mb-1">SCROLL</span>
+          <i data-lucide="chevron-down" class="w-4 h-4 text-gold"></i>
+        </div>
+      </section>
+
+      <!-- ===================================================== -->
+      <!-- SECTION 3: WELCOME MESSAGE (Off-white/Cream + Maroon) -->
+      <!-- ===================================================== -->
+      <section id="welcomeSection" class="reveal-section relative px-8 py-14 text-center bg-cream">
+        <div class="w-10 h-[1px] bg-gold mx-auto mb-5"></div>
+        <p id="dispBlessingText" class="font-serif italic text-[18.5px] leading-[1.72] text-maroon max-w-[335px] mx-auto">
+          We are honored to welcome you to our Wedding ceremony. As the couple begins their journey together in faith and love, we thank you for being part of this blessed occasion.
+        </p>
+        <div class="flex items-center justify-center gap-2.5 mt-6 text-gold text-xs">
+          <span class="w-12 h-[1px] bg-gold/60"></span>
+          <span>♥</span>
+          <span class="w-12 h-[1px] bg-gold/60"></span>
+        </div>
+      </section>
+
+      <!-- ===================================================== -->
+      <!-- SECTION 4: INTERACTIVE 'SCRATCH TO REVEAL' DATE CARD  -->
+      <!-- ===================================================== -->
+      <section class="reveal-section relative px-6 py-12 text-center bg-dustyPink/25 border-y border-dustyPink/40">
+        <h2 class="font-script text-[40px] text-maroon leading-tight">Scratch to Reveal</h2>
+        <p class="font-sans text-[10px] font-semibold uppercase tracking-[0.2em] text-maroon/75 mb-6">
+          Swipe over the glittery heart to reveal our date
+        </p>
+
+        <!-- Heart-Shaped Scratch Card Container -->
+        <div class="relative w-[268px] h-[248px] mx-auto heart-shadow select-none">
+          <!-- Revealed Date Underneath -->
+          <div class="absolute inset-0 flex flex-col items-center justify-center bg-cream rounded-3xl border-2 border-gold/50 px-5 pt-4 pb-6 shadow-inner">
+            <p class="font-serif italic text-[14px] text-maroon/80">You're Invited!</p>
+            <p id="dispScratchDate" class="font-serif font-bold text-[21px] text-maroon mt-1 tracking-tight">
+              September 30, 2026
+            </p>
+            <p id="dispScratchDay" class="font-serif italic text-[15px] text-maroon/90 mt-0.5">
+              Wednesday
+            </p>
+            <p id="dispScratchTime" class="font-sans text-[11px] font-semibold tracking-[0.16em] text-maroon uppercase mt-1.5 px-3 py-0.5 rounded-full bg-dustyPink/30">
+              10:30 AM
+            </p>
+            <p id="dispScratchCouple2Date" class="hidden font-sans text-[10px] font-semibold text-maroon/80 mt-2 pt-1.5 border-t border-gold/40">
+              Couple 2: Oct 01, 2026 • 07:30 PM
+            </p>
+          </div>
+
+          <!-- Glittery Dusty Pink Heart Canvas -->
+          <canvas id="scratchCanvas" width="268" height="248" class="absolute inset-0 w-full h-full cursor-pointer touch-none transition-opacity duration-700"></canvas>
+        </div>
+
+        <button type="button" onclick="revealScratchHeart()" class="mt-4 font-sans text-[11px] font-medium text-maroon/80 hover:text-maroon underline underline-offset-4 transition cursor-pointer">
+          Tap here to reveal instantly
+        </button>
+      </section>
+
+      <!-- ===================================================== -->
+      <!-- SECTION 5: COUPLE PHOTO & 'COUNTING DOWN TO FOREVER'  -->
+      <!-- ===================================================== -->
+      <section class="reveal-section px-6 pt-10 pb-8 bg-cream">
+        <!-- Couple 1 Photo Banner -->
+        <div class="relative rounded-2xl overflow-hidden shadow-lg border border-gold/40 bg-white p-2">
+          <div class="relative h-[230px] w-full rounded-xl overflow-hidden bg-creamWarm">
+            <img id="dispCouple1Photo"
+              src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80"
+              onerror="this.src='https://placehold.co/600x400/F7F1EB/5C1E26?text=Our+Special+Day'"
+              alt="Couple Celebration"
+              class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-t from-maroonDark/40 via-transparent to-transparent"></div>
+            <span id="dispPhoto1Caption" class="hidden absolute bottom-2.5 left-3 px-2.5 py-0.5 rounded-full bg-cream/90 text-maroon font-sans text-[10px] font-semibold">
+              Couple 1
+            </span>
+          </div>
+        </div>
+
+        <!-- Couple 2 Photo Banner (Double Wedding Mode) -->
+        <div id="couple2PhotoWrapper" class="hidden mt-4 relative rounded-2xl overflow-hidden shadow-lg border border-gold/40 bg-white p-2">
+          <div class="relative h-[200px] w-full rounded-xl overflow-hidden bg-creamWarm">
+            <img id="dispCouple2Photo"
+              src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80"
+              onerror="this.src='https://placehold.co/600x400/F7F1EB/5C1E26?text=Couple+Two'"
+              alt="Couple 2 Celebration"
+              class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-maroonDark/40 via-transparent to-transparent"></div>
+            <span id="dispPhoto2Caption" class="absolute bottom-2.5 left-3 px-2.5 py-0.5 rounded-full bg-cream/90 text-maroon font-sans text-[10px] font-semibold">
+              Couple 2
+            </span>
+          </div>
+        </div>
+
+        <!-- Live Countdown Timer -->
+        <div class="pt-10 pb-2 text-center">
+          <h2 class="font-script text-[38px] text-maroon mb-6">Counting Down to Forever</h2>
+
+          <div class="grid grid-cols-4 gap-2.5 max-w-[340px] mx-auto">
+            <div class="bg-white rounded-2xl py-3.5 px-1 shadow-sm border border-gold/40">
+              <div id="cdDays" class="font-serif font-bold text-[27px] text-maroon leading-none">89</div>
+              <div class="font-sans text-[9px] font-semibold tracking-[0.14em] text-maroon/70 uppercase mt-1.5">Days</div>
+            </div>
+            <div class="bg-white rounded-2xl py-3.5 px-1 shadow-sm border border-gold/40">
+              <div id="cdHours" class="font-serif font-bold text-[27px] text-maroon leading-none">22</div>
+              <div class="font-sans text-[9px] font-semibold tracking-[0.14em] text-maroon/70 uppercase mt-1.5">Hours</div>
+            </div>
+            <div class="bg-white rounded-2xl py-3.5 px-1 shadow-sm border border-gold/40">
+              <div id="cdMinutes" class="font-serif font-bold text-[27px] text-maroon leading-none">03</div>
+              <div class="font-sans text-[9px] font-semibold tracking-[0.14em] text-maroon/70 uppercase mt-1.5">Minutes</div>
+            </div>
+            <div class="bg-white rounded-2xl py-3.5 px-1 shadow-sm border border-gold/40">
+              <div id="cdSeconds" class="font-serif font-bold text-[27px] text-maroon leading-none">31</div>
+              <div class="font-sans text-[9px] font-semibold tracking-[0.14em] text-maroon/70 uppercase mt-1.5">Seconds</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================== -->
+      <!-- SECTION 6: PROGRAM TIMELINE                           -->
+      <!-- ===================================================== -->
+      <section class="reveal-section px-7 py-10 bg-creamWarm/70 border-t border-gold/25">
+        <div class="text-center mb-7">
+          <div class="w-10 h-10 rounded-full bg-dustyPink/30 text-maroon border border-gold/40 flex items-center justify-center mx-auto mb-2">
+            <i data-lucide="clock" class="w-4 h-4"></i>
+          </div>
+          <h2 class="font-script text-[38px] text-maroon">Program Timeline</h2>
+          <div class="flex items-center justify-center gap-2 text-gold text-xs mt-1">
+            <span class="w-8 h-[1px] bg-gold/60"></span><span>♥</span><span class="w-8 h-[1px] bg-gold/60"></span>
+          </div>
+        </div>
+
+        <div id="dispProgramTimeline" class="relative pl-6 border-l-[1.5px] border-gold/60 space-y-6 ml-3">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </section>
+
+      <!-- ===================================================== -->
+      <!-- SECTION 7: VENUE DETAILS & ARCHITECTURAL LINE-ART     -->
+      <!-- ===================================================== -->
+      <section class="reveal-section px-7 py-10 text-center bg-cream">
+        <div class="w-10 h-10 rounded-full bg-dustyPink/30 text-maroon border border-gold/40 flex items-center justify-center mx-auto mb-2">
+          <i data-lucide="map-pin" class="w-4 h-4"></i>
+        </div>
+        <h2 class="font-script text-[38px] text-maroon">Venue</h2>
+        <div class="flex items-center justify-center gap-2 text-gold text-xs mt-1 mb-5">
+          <span class="w-8 h-[1px] bg-gold/60"></span><span>♥</span><span class="w-8 h-[1px] bg-gold/60"></span>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gold/35">
+          <h3 id="dispVenueName" class="font-serif font-bold text-[22px] text-maroon">
+            The Taj Mahal Palace
+          </h3>
+          <p id="dispVenueAddress" class="font-serif text-[15.5px] text-maroon/80 mt-1.5 leading-relaxed">
+            Apollo Bandar, Colaba, Mumbai, Maharashtra 400001
+          </p>
+
+          <!-- Faint Architectural Line-Art Illustration -->
+          <div class="my-5 opacity-60">
+            <svg viewBox="0 0 320 95" class="w-full max-w-[260px] mx-auto stroke-maroon/65 fill-none" stroke-width="1.1">
+              <path d="M135,42 C135,20 185,20 185,42" />
+              <line x1="160" y1="12" x2="160" y2="25" />
+              <rect x="130" y="42" width="60" height="45" />
+              <path d="M65,48 C65,33 95,33 95,48" />
+              <rect x="62" y="48" width="36" height="39" />
+              <path d="M225,48 C225,33 255,33 255,48" />
+              <rect x="222" y="48" width="36" height="39" />
+              <rect x="25" y="54" width="270" height="33" />
+              <path d="M148,87 L148,65 C148,58 172,58 172,65 L172,87" />
+              <path d="M108,87 L108,68 C108,63 122,63 122,68 L122,87" />
+              <path d="M198,87 L198,68 C198,63 212,63 212,68 L212,87" />
+              <line x1="10" y1="87" x2="310" y2="87" />
+            </svg>
+          </div>
+
+          <a id="dispVenueMapLink" href="https://maps.google.com/?q=The+Taj+Mahal+Palace+Mumbai" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2 w-full py-3.5 px-5 rounded-xl bg-maroon hover:bg-maroonDark text-cream font-sans text-xs font-semibold tracking-wider uppercase shadow-md transition">
+            <i data-lucide="navigation" class="w-3.5 h-3.5 text-goldLight"></i>
+            View on Google Maps
+          </a>
+        </div>
+      </section>
+
+      <!-- ===================================================== -->
+      <!-- SECTION 8: DRESS CODE & WEDDING / PRE-WEDDING EVENTS  -->
+      <!-- ===================================================== -->
+      <section class="reveal-section px-7 py-10 text-center bg-dustyPink/20 border-y border-dustyPink/35 space-y-10">
+        <!-- Dress Code -->
+        <div>
+          <div class="w-10 h-10 rounded-full bg-cream text-maroon border border-gold/40 flex items-center justify-center mx-auto mb-2">
+            <i data-lucide="shirt" class="w-4 h-4"></i>
+          </div>
+          <h2 class="font-script text-[38px] text-maroon">Dress Code</h2>
+          <div class="flex items-center justify-center gap-2 text-gold text-xs mt-1 mb-5">
+            <span class="w-8 h-[1px] bg-gold/60"></span><span>♥</span><span class="w-8 h-[1px] bg-gold/60"></span>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 shadow-sm border border-gold/35 space-y-5">
+            <div>
+              <h3 class="font-serif font-bold text-[19px] text-maroon">Women</h3>
+              <p id="dispDressWomen" class="font-serif text-[15.5px] text-maroon/80 mt-1">
+                Elegant formal attire in pastel or jewel tones
+              </p>
+            </div>
+            <div class="w-16 h-[1px] bg-gold/50 mx-auto"></div>
+            <div>
+              <h3 class="font-serif font-bold text-[19px] text-maroon">Men</h3>
+              <p id="dispDressMen" class="font-serif text-[15.5px] text-maroon/80 mt-1">
+                Suit, sherwani, or traditional formal wear
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wedding & Pre-Wedding Celebrations -->
+        <div>
+          <div class="w-10 h-10 rounded-full bg-cream text-maroon border border-gold/40 flex items-center justify-center mx-auto mb-2">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+          </div>
+          <h2 class="font-script text-[38px] text-maroon">Wedding Celebrations</h2>
+          <p class="font-sans text-[10px] uppercase tracking-[0.18em] text-maroon/70 mt-0.5">Ceremonies &amp; Festivities</p>
+          <div class="flex items-center justify-center gap-2 text-gold text-xs mt-2 mb-5">
+            <span class="w-8 h-[1px] bg-gold/60"></span><span>♥</span><span class="w-8 h-[1px] bg-gold/60"></span>
+          </div>
+
+          <div id="dispCelebrationEventsList" class="bg-white rounded-2xl p-6 shadow-sm border border-gold/35 space-y-5">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================== -->
+      <!-- SECTION 9: LOGISTICS (TRANSPORTATION, STAY, GIFTS)    -->
+      <!-- ===================================================== -->
+      <section class="reveal-section px-7 py-10 space-y-6 text-center bg-cream">
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gold/35">
+          <div class="w-9 h-9 rounded-full bg-dustyPink/30 text-maroon border border-gold/40 flex items-center justify-center mx-auto mb-2">
+            <i data-lucide="car" class="w-4 h-4"></i>
+          </div>
+          <h3 class="font-script text-[33px] text-maroon">Transportation</h3>
+          <p id="dispTransportText" class="font-serif text-[15.5px] text-maroon/80 mt-2 leading-relaxed">
+            Shuttle service will be available from city center to the venue. Departs from Central Station at 3:30 PM.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gold/35">
+          <div class="w-9 h-9 rounded-full bg-dustyPink/30 text-maroon border border-gold/40 flex items-center justify-center mx-auto mb-2">
+            <i data-lucide="bed-double" class="w-4 h-4"></i>
+          </div>
+          <h3 class="font-script text-[33px] text-maroon">Accommodation</h3>
+          <p id="dispAccommodationText" class="font-serif text-[15.5px] text-maroon/80 mt-2 leading-relaxed">
+            Special rates at The Taj Mahal Palace (5 min from venue). Use code WEDDING2026 when booking.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gold/35">
+          <div class="w-9 h-9 rounded-full bg-dustyPink/30 text-maroon border border-gold/40 flex items-center justify-center mx-auto mb-2">
+            <i data-lucide="gift" class="w-4 h-4"></i>
+          </div>
+          <h3 class="font-script text-[33px] text-maroon">Gifts</h3>
+          <p id="dispGiftsText" class="font-serif text-[15.5px] text-maroon/80 mt-2 leading-relaxed">
+            Your love, blessings, and presence are the greatest gifts we could ask for!
+          </p>
+        </div>
+      </section>
+
+      <!-- ===================================================== -->
+      <!-- SECTION 10: DIRECT WHATSAPP RSVP & SEND A MESSAGE     -->
+      <!-- ===================================================== -->
+      <section id="rsvpSection" class="reveal-section px-7 py-10 bg-dustyPink/25 border-t border-dustyPink/40">
+        <div class="text-center mb-6">
+          <div class="w-10 h-10 rounded-full bg-cream text-maroon border border-gold/40 flex items-center justify-center mx-auto mb-2">
+            <i data-lucide="mail-heart" class="w-4 h-4"></i>
+          </div>
+          <h2 class="font-script text-[38px] text-maroon">RSVP &amp; Wishes</h2>
+          <p class="font-serif italic text-[15px] text-maroon/80">Tap a host contact &amp; send your RSVP directly on WhatsApp</p>
+        </div>
+
+        <!-- Selectable RSVP Host Contact Cards -->
+        <div class="bg-cream rounded-2xl p-4 border border-gold/50 mb-4 font-sans shadow-sm">
+          <div class="text-[10px] font-bold uppercase tracking-wider text-maroon mb-2.5 flex items-center justify-between gap-2">
+            <span class="flex items-center gap-1.5">
+              <i data-lucide="phone-call" class="w-3.5 h-3.5 text-gold shrink-0"></i>
+              <span>Select Host Contact for WhatsApp RSVP</span>
+            </span>
+            <span class="text-[9px] text-maroon/65 font-medium shrink-0">Tap WhatsApp card</span>
+          </div>
+          <div id="dispHostContactsList" class="space-y-2">
+            <!-- Dynamically populated selectable host cards with WhatsApp icon -->
+          </div>
+        </div>
+
+        <!-- Interactive RSVP & Message Form -->
+        <form id="rsvpForm" onsubmit="handleWhatsAppRsvpSubmit(event)" class="bg-white rounded-2xl p-5 shadow-md border border-gold/40 space-y-4 font-sans text-xs">
+
+          <!-- Your Full Name -->
+          <div>
+            <label class="block font-semibold text-maroon mb-1">Your Full Name *</label>
+            <input type="text" id="rsvpFullName" required placeholder="Enter your full name"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink/70 focus:border-maroon focus:ring-1 focus:ring-maroon outline-none text-maroon" />
+          </div>
+
+          <!-- Email / Phone -->
+          <div>
+            <label class="block font-semibold text-maroon mb-1">Your Email or Phone</label>
+            <input type="text" id="rsvpEmail" placeholder="you@example.com / 0300..."
+              class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink/70 focus:border-maroon focus:ring-1 focus:ring-maroon outline-none text-maroon" />
+          </div>
+
+          <!-- Attendance Choice -->
+          <div>
+            <label class="block font-semibold text-maroon mb-1.5">Will you be attending? *</label>
+            <div class="grid grid-cols-2 gap-2">
+              <label class="cursor-pointer">
+                <input type="radio" name="rsvpAttendanceRadio" value="Attending" checked onchange="toggleAttendingGroupFields()" class="peer sr-only" />
+                <div class="py-2.5 px-2.5 rounded-xl border border-dustyPink text-center font-semibold text-[11px] text-maroon/80 peer-checked:bg-emerald-800 peer-checked:text-white peer-checked:border-emerald-800 transition">
+                  ✓ Yes, Happily Attending
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="rsvpAttendanceRadio" value="Not Attending" onchange="toggleAttendingGroupFields()" class="peer sr-only" />
+                <div class="py-2.5 px-2.5 rounded-xl border border-dustyPink text-center font-semibold text-[11px] text-maroon/80 peer-checked:bg-maroon peer-checked:text-cream peer-checked:border-maroon transition">
+                  ✕ Regretfully Unable
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Party Type & Dynamic Add Family Member List -->
+          <div id="attendingGroupContainer" class="space-y-3 pt-1">
+            <div>
+              <label class="block font-semibold text-maroon mb-1.5">Invitation Party Type</label>
+              <div class="grid grid-cols-2 gap-2">
+                <label class="cursor-pointer">
+                  <input type="radio" name="inviteGroupType" value="Single" checked onchange="handleGroupTypeChange()" class="peer sr-only" />
+                  <div class="py-2 px-3 rounded-xl border border-dustyPink text-center font-medium text-maroon/80 peer-checked:bg-maroon peer-checked:text-cream peer-checked:border-maroon transition">
+                    Single
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="inviteGroupType" value="With Family" onchange="handleGroupTypeChange()" class="peer sr-only" />
+                  <div class="py-2 px-3 rounded-xl border border-dustyPink text-center font-medium text-maroon/80 peer-checked:bg-maroon peer-checked:text-cream peer-checked:border-maroon transition">
+                    With Family
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- Add Accompanying Guest / Family Member Names -->
+            <div class="bg-creamWarm/80 rounded-xl p-3 border border-gold/40 space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-semibold text-maroon text-[11px]">Accompanying Family / Guests</span>
+                <button type="button" onclick="addFamilyMemberField()" class="px-2.5 py-1 rounded-lg bg-maroon hover:bg-maroonDark text-cream text-[10px] font-semibold transition cursor-pointer shrink-0">
+                  + Add Person
+                </button>
+              </div>
+              <div id="familyMembersContainer" class="space-y-2">
+                <!-- Dynamic guest name inputs -->
+              </div>
+              <div class="text-[11px] text-maroon/80 flex justify-between pt-1.5 border-t border-gold/30">
+                <span>Total Attending Guests:</span>
+                <strong id="totalGuestsCountLabel" class="text-maroon">1 Person</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Personal Dua / Wishes -->
+          <div>
+            <label class="block font-semibold text-maroon mb-1">Personal Dua &amp; Wishes</label>
+            <textarea id="rsvpMessage" rows="3" placeholder="Write your blessings & message for the couple..."
+              class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink/70 focus:border-maroon focus:ring-1 focus:ring-maroon outline-none text-maroon resize-none"></textarea>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit"
+            class="w-full py-3.5 rounded-xl bg-maroon hover:bg-maroonDark text-cream font-bold text-xs tracking-wider uppercase shadow-md transition flex items-center justify-center gap-2 cursor-pointer">
+            <i data-lucide="send" class="w-4 h-4 text-goldLight"></i>
+            Confirm &amp; Send on WhatsApp
+          </button>
+
+          <!-- Instant Receipt & Direct Fallback Link -->
+          <div id="rsvpFallbackReceipt" class="hidden p-3.5 rounded-xl bg-emerald-50 border border-emerald-300 text-emerald-950 space-y-2">
+            <div class="font-bold text-xs flex items-center gap-1.5 text-emerald-900">
+              <span>✓</span>
+              <span id="rsvpReceiptHeading">RSVP Ready for WhatsApp!</span>
+            </div>
+            <p class="text-[11px] text-emerald-800 leading-snug">
+              If WhatsApp didn't open automatically, tap the direct green button below to send your confirmation to <strong id="rsvpReceiptHostName">Host</strong>:
+            </p>
+            <a id="rsvpDirectFallbackLink" href="#" target="_blank" rel="noopener noreferrer"
+              class="w-full py-2.5 px-3 rounded-lg bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow transition">
+              <span>Open WhatsApp Chat Now ↗</span>
+            </a>
+          </div>
+        </form>
+      </section>
+
+      <!-- ===================================================== -->
+      <!-- SECTION 11: FOOTER                                    -->
+      <!-- ===================================================== -->
+      <footer class="px-7 pt-8 pb-24 text-center bg-cream">
+        <div class="w-24 h-[1px] bg-gold/60 mx-auto mb-6"></div>
+        <p class="font-script text-[36px] text-maroon leading-tight">
+          We can't wait to<br>celebrate with you!
+        </p>
+        <p id="dispFooterNames" class="font-serif italic text-[19px] text-maroon/90 mt-3">
+          With Love &amp; Blessings
+        </p>
+        <button type="button" id="footerAdminEmblem" onclick="handleFooterEmblemTap()" aria-label="Emblem" title=""
+          class="mt-5 inline-flex items-center justify-center w-7 h-7 rounded-full text-gold/75 hover:text-gold text-xs select-none cursor-pointer bg-transparent border-0">
+          ♥
+        </button>
+      </footer>
+
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- FULL-SCREEN LUXURY CUSTOMIZER STUDIO (100dvh, NO CLIPPING)-->
+  <!-- ========================================================= -->
+  <div id="customizerStudio" class="font-sans text-maroon">
+
+    <!-- Sticky Top Header -->
+    <header class="shrink-0 bg-maroonDark text-cream px-4 sm:px-6 py-3.5 border-b border-gold/40 flex items-center justify-between shadow-md z-20">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-gold/20 text-goldLight flex items-center justify-center border border-gold/40 shrink-0">
+          <i data-lucide="wand-2" class="w-4 h-4"></i>
+        </div>
+        <div>
+          <h2 class="font-bold text-sm sm:text-base text-goldLight leading-tight">Wedding Invitation Studio</h2>
+          <p class="text-[10px] sm:text-[11px] text-dustyPink">Full-screen editor • Zero clipped fields • GitHub Pages ready</p>
+        </div>
+      </div>
+      <button type="button" onclick="closeCustomizerStudio()" class="px-3 py-1.5 rounded-xl bg-maroon hover:bg-white/15 text-cream text-xs font-semibold flex items-center gap-1 border border-gold/30 cursor-pointer">
+        <span>Close</span>
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+    </header>
+
+    <!-- Sticky Pill Tab Bar -->
+    <nav class="shrink-0 bg-creamWarm border-b border-dustyPink/50 px-3 sm:px-6 py-2.5 flex gap-2 overflow-x-auto z-10">
+      <button type="button" onclick="switchStudioTab('couple')" id="studioTab-couple" class="studio-tab px-4 py-2 rounded-full text-xs font-bold bg-maroon text-cream shadow-sm whitespace-nowrap cursor-pointer">
+        1. Couple &amp; Design
+      </button>
+      <button type="button" onclick="switchStudioTab('events')" id="studioTab-events" class="studio-tab px-4 py-2 rounded-full text-xs font-semibold bg-white text-maroon border border-dustyPink/60 whitespace-nowrap cursor-pointer">
+        2. Events &amp; Toggles
+      </button>
+      <button type="button" onclick="switchStudioTab('whatsapp')" id="studioTab-whatsapp" class="studio-tab px-4 py-2 rounded-full text-xs font-semibold bg-white text-maroon border border-dustyPink/60 whitespace-nowrap flex items-center gap-1.5 cursor-pointer">
+        <span>3. WhatsApp Invites &amp; RSVPs</span>
+        <span id="studioRsvpBadge" class="px-1.5 py-0.5 rounded-full bg-gold/30 text-maroon text-[10px] font-bold">0</span>
+      </button>
+      <button type="button" onclick="switchStudioTab('github')" id="studioTab-github" class="studio-tab px-4 py-2 rounded-full text-xs font-semibold bg-white text-maroon border border-dustyPink/60 whitespace-nowrap cursor-pointer">
+        4. Export for GitHub
+      </button>
+    </nav>
+
+    <!-- Scrollable Body -->
+    <main id="studioScrollBody" class="studio-scroll px-4 sm:px-8 pt-5 max-w-4xl w-full mx-auto text-xs">
+
+      <!-- ======================================================= -->
+      <!-- TAB 1: COUPLE & DESIGN                                  -->
+      <!-- ======================================================= -->
+      <div id="studioPanel-couple" class="studio-panel space-y-6">
+
+        <!-- Single vs Double Wedding Switch -->
+        <div class="p-4 sm:p-5 rounded-2xl bg-dustyPink/25 border border-gold/60 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h3 class="font-bold text-sm text-maroon">Wedding Ceremony Mode</h3>
+            <p class="text-[11px] text-maroon/80 mt-0.5">Choose Single Wedding or Double Wedding (for 2 couples in one card)</p>
+          </div>
+          <div class="inline-flex rounded-xl bg-white p-1 border border-dustyPink shadow-sm self-start sm:self-auto">
+            <button type="button" id="btnModeSingle" onclick="setWeddingMode('single')" class="px-4 py-2 rounded-lg font-bold text-xs transition cursor-pointer">
+              Single Wedding
+            </button>
+            <button type="button" id="btnModeDouble" onclick="setWeddingMode('double')" class="px-4 py-2 rounded-lg font-bold text-xs transition cursor-pointer">
+              Double Wedding (2)
+            </button>
+          </div>
+        </div>
+
+        <!-- Admin PIN Security Setting -->
+        <div class="p-4 sm:p-5 rounded-2xl bg-white border border-dustyPink/60 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h3 class="font-bold text-sm text-maroon">Admin Mode PIN</h3>
+            <p class="text-[11px] text-maroon/75 mt-0.5">Guests never see Customize/Send buttons. Unlock via 5 taps on footer ♥ or <code>?admin=1</code>.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <input type="text" id="cfgAdminPin" maxlength="10" placeholder="1234"
+              class="w-28 px-3 py-2 rounded-xl border border-dustyPink bg-cream/40 font-bold text-center text-xs" />
+            <button type="button" onclick="exitAdminMode()" class="px-3 py-2 rounded-xl border border-maroon/40 text-maroon hover:bg-creamWarm font-semibold text-xs cursor-pointer">
+              Exit Admin
+            </button>
+          </div>
+        </div>
+
+        <!-- Envelope Color Palette -->
+        <div class="p-4 sm:p-5 rounded-2xl bg-white border border-dustyPink/60 space-y-3">
+          <h3 class="font-bold text-sm text-maroon">Envelope &amp; Card Palette</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <button type="button" onclick="applyPalettePreset('dustyClassic')" class="p-3 rounded-xl bg-creamWarm/60 border border-dustyPink hover:border-maroon flex items-center gap-2.5 text-left cursor-pointer">
+              <span class="w-7 h-7 rounded-full bg-[#D4A3A8] border border-gold shrink-0"></span>
+              <div><div class="font-bold">Dusty Pink</div><div class="text-[10px] text-maroon/70">Classic Cream &amp; Gold</div></div>
+            </button>
+            <button type="button" onclick="applyPalettePreset('champagneRose')" class="p-3 rounded-xl bg-creamWarm/60 border border-dustyPink hover:border-maroon flex items-center gap-2.5 text-left cursor-pointer">
+              <span class="w-7 h-7 rounded-full bg-[#E3C1B4] border border-gold shrink-0"></span>
+              <div><div class="font-bold">Champagne Blush</div><div class="text-[10px] text-maroon/70">Warm Rose Gold</div></div>
+            </button>
+            <button type="button" onclick="applyPalettePreset('royalIvory')" class="p-3 rounded-xl bg-creamWarm/60 border border-dustyPink hover:border-maroon flex items-center gap-2.5 text-left cursor-pointer">
+              <span class="w-7 h-7 rounded-full bg-[#E8DEC8] border border-gold shrink-0"></span>
+              <div><div class="font-bold">Royal Ivory</div><div class="text-[10px] text-maroon/70">Cream &amp; Maroon</div></div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Couple 1 Fields -->
+        <div class="p-4 sm:p-5 rounded-2xl bg-white border border-dustyPink/60 space-y-4">
+          <h3 class="font-bold text-sm text-maroon border-b border-dustyPink/40 pb-2">Couple 1 Details</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="space-y-3">
+              <div>
+                <label class="block font-semibold mb-1">Groom 1 Name</label>
+                <input type="text" id="cfgGroom1Name" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40 text-sm" />
+              </div>
+              <div>
+                <label class="block font-semibold mb-1">Groom 1 Parents</label>
+                <input type="text" id="cfgGroom1Parents" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40" />
+              </div>
+              <div>
+                <label class="block font-semibold mb-1">Groom 1 Qualification / Role</label>
+                <input type="text" id="cfgGroom1Title" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40" />
+              </div>
+            </div>
+            <div class="space-y-3">
+              <div>
+                <label class="block font-semibold mb-1">Bride 1 Name</label>
+                <input type="text" id="cfgBride1Name" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40 text-sm" />
+              </div>
+              <div>
+                <label class="block font-semibold mb-1">Bride 1 Parents</label>
+                <input type="text" id="cfgBride1Parents" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40" />
+              </div>
+              <div>
+                <label class="block font-semibold mb-1">Bride 1 Qualification / Role</label>
+                <input type="text" id="cfgBride1Title" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Couple 2 Fields (Double Wedding) -->
+        <div id="adminCouple2Section" class="hidden p-4 sm:p-5 rounded-2xl bg-dustyPink/20 border-2 border-gold/60 space-y-4">
+          <h3 class="font-bold text-sm text-maroon border-b border-gold/40 pb-2">♥ Couple 2 Details (Double Wedding)</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="space-y-3">
+              <div>
+                <label class="block font-semibold mb-1">Groom 2 Name</label>
+                <input type="text" id="cfgGroom2Name" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-white text-sm" />
+              </div>
+              <div>
+                <label class="block font-semibold mb-1">Groom 2 Parents</label>
+                <input type="text" id="cfgGroom2Parents" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-white" />
+              </div>
+              <div>
+                <label class="block font-semibold mb-1">Groom 2 Qualification / Role</label>
+                <input type="text" id="cfgGroom2Title" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-white" />
+              </div>
+            </div>
+            <div class="space-y-3">
+              <div>
+                <label class="block font-semibold mb-1">Bride 2 Name</label>
+                <input type="text" id="cfgBride2Name" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-white text-sm" />
+              </div>
+              <div>
+                <label class="block font-semibold mb-1">Bride 2 Parents</label>
+                <input type="text" id="cfgBride2Parents" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-white" />
+              </div>
+              <div>
+                <label class="block font-semibold mb-1">Bride 2 Qualification / Role</label>
+                <input type="text" id="cfgBride2Title" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-white" />
+              </div>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+            <div>
+              <label class="block font-semibold mb-1">Couple 2 Date Line (Inside Scratch Heart)</label>
+              <input type="text" id="cfgScratchCouple2Date" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-white" />
+            </div>
+            <div>
+              <label class="block font-semibold mb-1">Couple 2 Photo URL</label>
+              <input type="url" id="cfgPhoto2Url" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-white" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Dates, Scratch Card & Photo -->
+        <div class="p-4 sm:p-5 rounded-2xl bg-white border border-dustyPink/60 space-y-4">
+          <h3 class="font-bold text-sm text-maroon border-b border-dustyPink/40 pb-2">Wedding Date, Countdown &amp; Photos</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block font-semibold mb-1">Countdown Target Date &amp; Time</label>
+              <input type="datetime-local" id="cfgTargetDateTime" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40" />
+            </div>
+            <div>
+              <label class="block font-semibold mb-1">Scratch Card Date Display</label>
+              <input type="text" id="cfgScratchDate" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40" />
+            </div>
+            <div>
+              <label class="block font-semibold mb-1">Day Name</label>
+              <input type="text" id="cfgScratchDay" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40" />
+            </div>
+            <div>
+              <label class="block font-semibold mb-1">Time Display</label>
+              <input type="text" id="cfgScratchTime" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40" />
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block font-semibold mb-1">Couple 1 Photo URL</label>
+              <input type="url" id="cfgPhoto1Url" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40" />
+            </div>
+            <div>
+              <label class="block font-semibold mb-1">Or Upload Photo from Device</label>
+              <input type="file" accept="image/*" onchange="handlePhotoUpload(event)" class="w-full text-xs text-maroon file:mr-3 file:py-2 file:px-3.5 file:rounded-xl file:border-0 file:bg-maroon file:text-cream file:cursor-pointer" />
+            </div>
+          </div>
+          <div>
+            <label class="block font-semibold mb-1">Welcome Blessing Note</label>
+            <textarea id="cfgBlessingText" rows="3" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40"></textarea>
+          </div>
+        </div>
+
+        <!-- Venue, Dress Code & Logistics -->
+        <div class="p-4 sm:p-5 rounded-2xl bg-white border border-dustyPink/60 space-y-4">
+          <h3 class="font-bold text-sm text-maroon border-b border-dustyPink/40 pb-2">Venue, Dress Code &amp; Logistics</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block font-semibold mb-1">Venue Name</label>
+              <input type="text" id="cfgVenueName" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40" />
+            </div>
+            <div>
+              <label class="block font-semibold mb-1">Google Maps Link</label>
+              <input type="url" id="cfgVenueMapLink" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40" />
+            </div>
+          </div>
+          <div>
+            <label class="block font-semibold mb-1">Venue Full Address</label>
+            <input type="text" id="cfgVenueAddress" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block font-semibold mb-1">Dress Code (Women)</label>
+              <input type="text" id="cfgDressWomen" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40" />
+            </div>
+            <div>
+              <label class="block font-semibold mb-1">Dress Code (Men)</label>
+              <input type="text" id="cfgDressMen" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40" />
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div>
+              <label class="block font-semibold mb-1">Transportation</label>
+              <input type="text" id="cfgTransportText" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40" />
+            </div>
+            <div>
+              <label class="block font-semibold mb-1">Accommodation</label>
+              <input type="text" id="cfgAccommodationText" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40" />
+            </div>
+            <div>
+              <label class="block font-semibold mb-1">Gifts &amp; Blessings Note</label>
+              <input type="text" id="cfgGiftsText" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-cream/40" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======================================================= -->
+      <!-- TAB 2: EVENTS & TOGGLES                                 -->
+      <!-- ======================================================= -->
+      <div id="studioPanel-events" class="studio-panel hidden space-y-6">
+
+        <div class="p-4 sm:p-5 rounded-2xl bg-white border border-dustyPink/60 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-dustyPink/40 pb-3">
+            <div>
+              <h3 class="font-bold text-sm text-maroon">Wedding Events (Toggle ON/OFF or Add Custom)</h3>
+              <p class="text-[11px] text-maroon/75">Toggle Nikkah, Mayo, Mehndi, Barat, Valima or add custom events</p>
+            </div>
+            <button type="button" onclick="addCustomCelebrationEvent()" class="px-4 py-2 rounded-xl bg-maroon hover:bg-maroonDark text-cream font-semibold text-xs flex items-center gap-1.5 shadow cursor-pointer">
+              <i data-lucide="plus" class="w-3.5 h-3.5"></i> Add Custom Event
+            </button>
+          </div>
+
+          <div id="adminCelebrationEventsList" class="space-y-3">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+
+        <div class="p-4 sm:p-5 rounded-2xl bg-white border border-dustyPink/60 space-y-4">
+          <div class="flex items-center justify-between border-b border-dustyPink/40 pb-3">
+            <div>
+              <h3 class="font-bold text-sm text-maroon">Program Timeline Steps</h3>
+              <p class="text-[11px] text-maroon/75">Guest Arrival, Wedding Ceremony, Reception steps</p>
+            </div>
+            <button type="button" onclick="addTimelineStep()" class="px-3.5 py-2 rounded-xl bg-dustyPink/35 hover:bg-dustyPink/55 text-maroon font-semibold text-xs cursor-pointer">
+              + Add Step
+            </button>
+          </div>
+          <div id="adminTimelineStepsList" class="space-y-3"></div>
+        </div>
+
+      </div>
+
+      <!-- ======================================================= -->
+      <!-- TAB 3: BULLETPROOF WHATSAPP INVITE SENDER & RSVP LOG    -->
+      <!-- ======================================================= -->
+      <div id="studioPanel-whatsapp" class="studio-panel hidden space-y-6">
+
+        <!-- Step A: Host -> Guest Personalized WhatsApp Invite Sender -->
+        <div class="p-4 sm:p-5 rounded-2xl bg-dustyPink/25 border-2 border-gold/60 space-y-4">
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-xl bg-maroon text-goldLight flex items-center justify-center shrink-0">
+              <i data-lucide="send" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-sm sm:text-base text-maroon">Send Personalized Invitation on WhatsApp</h3>
+              <p class="text-[11px] text-maroon/80 mt-0.5 leading-relaxed">
+                Enter your guest's name &amp; WhatsApp number. They will receive a personalized invitation link that displays their animated name badge at the top of the card!
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label class="block font-bold text-maroon mb-1">Guest Full Name *</label>
+              <input type="text" id="genGuestNameInput" oninput="refreshWhatsAppInvitePreview()" placeholder="e.g. Mr. Ali Raza"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-white text-sm" />
+            </div>
+            <div>
+              <label class="block font-bold text-maroon mb-1">Guest WhatsApp Number <span class="font-normal text-maroon/65">(Optional)</span></label>
+              <input type="tel" id="genGuestPhoneInput" oninput="refreshWhatsAppInvitePreview()" placeholder="e.g. 03001234567 or 923001234567"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-white text-sm" />
+              <p class="text-[10px] text-maroon/65 mt-1">Leave blank to pick contact directly inside WhatsApp</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label class="block font-bold text-maroon mb-1">Invitation Type</label>
+              <select id="genGuestFamilySelect" onchange="refreshWhatsAppInvitePreview()" class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-white text-xs font-semibold">
+                <option value="family">With Family (Shows "&amp; Family" Chip)</option>
+                <option value="single">Single Invitation (Shows Name Only)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block font-bold text-maroon mb-1">Your Live GitHub Pages / Hosted Card URL</label>
+              <input type="url" id="genHostedBaseUrl" oninput="refreshWhatsAppInvitePreview()" placeholder="https://shehriahmed.github.io/Online-Card/"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-dustyPink bg-white text-xs" />
+            </div>
+          </div>
+
+          <!-- Sandbox / Local File Warning Note -->
+          <div id="sandboxUrlNotice" class="hidden p-3 rounded-xl bg-amber-50 border border-amber-300 text-amber-950 text-[11px] leading-snug">
+            <strong>Tip for WhatsApp Links:</strong> You are currently viewing this card in a local/preview environment. Your live GitHub URL (<code>https://shehriahmed.github.io/Online-Card/</code>) is pre-filled above so guests can open it on their phones!
+          </div>
+
+          <!-- Live Message Preview Box -->
+          <div class="bg-white rounded-xl p-3.5 border border-dustyPink/70 space-y-1.5">
+            <div class="text-[10px] font-bold uppercase tracking-wider text-maroon/65">WhatsApp Message Preview:</div>
+            <pre id="waInviteTextPreview" class="whitespace-pre-wrap font-sans text-[11px] text-maroon/90 leading-relaxed bg-creamWarm/60 p-2.5 rounded-lg border border-dustyPink/40"></pre>
+          </div>
+
+          <!-- Bulletproof Action Buttons + Direct Anchor Fallback -->
+          <div class="flex flex-wrap items-center gap-2.5 pt-1">
+            <a id="directWhatsAppInviteAnchor" href="#" target="_blank" rel="noopener noreferrer" onclick="handleDirectInviteAnchorClick(event)"
+              class="px-5 py-3 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold text-xs shadow-md transition flex items-center gap-2 cursor-pointer">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              <span>Send Invite on WhatsApp ↗</span>
+            </a>
+
+            <button type="button" onclick="copyGuestInviteMessageAndLink()"
+              class="px-4 py-3 rounded-xl bg-white border border-maroon/40 hover:bg-creamWarm text-maroon font-bold text-xs flex items-center gap-1.5 cursor-pointer">
+              <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+              <span>Copy Message &amp; Link</span>
+            </button>
+
+            <button type="button" onclick="previewGuestChipLive()"
+              class="px-4 py-3 rounded-xl bg-gold/30 border border-gold text-maroon font-bold text-xs cursor-pointer">
+              Preview Chip on Card
+            </button>
+          </div>
+        </div>
+
+        <!-- Step B: Configure Host WhatsApp Numbers (Receivers of Guest RSVPs) -->
+        <div class="p-4 sm:p-5 rounded-2xl bg-white border border-dustyPink/60 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-dustyPink/40 pb-3">
+            <div>
+              <h3 class="font-bold text-sm text-maroon">Saved RSVP Host Contacts (Permanent)</h3>
+              <p class="text-[11px] text-maroon/75">Save once—all host names, numbers &amp; WhatsApp badges stay saved permanently on the card so you never re-enter them!</p>
+            </div>
+            <button type="button" onclick="addHostContact()" class="px-3.5 py-2 rounded-xl bg-maroon hover:bg-maroonDark text-cream font-semibold text-xs cursor-pointer">
+              + Add Host Contact
+            </button>
+          </div>
+          <div id="adminHostContactsContainer" class="space-y-3"></div>
+        </div>
+
+        <!-- Step C: Local RSVP Log & CSV Export -->
+        <div class="p-4 sm:p-5 rounded-2xl bg-white border border-dustyPink/60 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-bold text-sm text-maroon">Recorded RSVP Confirmations Log</h3>
+            <button type="button" onclick="exportRsvpsAsCsv()" class="px-3.5 py-2 rounded-xl bg-maroon text-cream font-semibold text-xs flex items-center gap-1.5 hover:bg-maroonDark cursor-pointer">
+              <i data-lucide="download" class="w-3.5 h-3.5"></i> Export CSV
+            </button>
+          </div>
+          <div class="overflow-x-auto rounded-xl border border-dustyPink/50">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-creamWarm text-maroon uppercase text-[10px] tracking-wider">
+                <tr>
+                  <th class="p-3">Guest Name</th>
+                  <th class="p-3">Status</th>
+                  <th class="p-3">Party &amp; Members</th>
+                  <th class="p-3">Wishes</th>
+                  <th class="p-3 text-right">Action</th>
+                </tr>
+              </thead>
+              <tbody id="adminRsvpTableBody" class="divide-y divide-dustyPink/30 text-xs">
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ======================================================= -->
+      <!-- TAB 4: EXPORT STANDALONE index.html FOR GITHUB PAGES    -->
+      <!-- ======================================================= -->
+      <div id="studioPanel-github" class="studio-panel hidden space-y-5">
+        <div class="p-5 sm:p-6 rounded-2xl bg-maroonDark text-cream border border-gold/50 space-y-4">
+          <div class="flex items-start gap-3.5">
+            <div class="w-11 h-11 rounded-xl bg-gold/20 text-goldLight flex items-center justify-center shrink-0 border border-gold/40">
+              <i data-lucide="github" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-base text-goldLight">Export Standalone <code class="text-white">index.html</code> for GitHub Pages</h3>
+              <p class="text-xs text-dustyPink mt-1 leading-relaxed">
+                Download your completely customized, self-contained <code class="text-goldLight">index.html</code> file with all your names, events, host WhatsApp numbers, and rich WhatsApp link preview meta tags (<code class="text-goldLight">og:title</code>, <code class="text-goldLight">og:description</code>, <code class="text-goldLight">og:image</code>) embedded directly inside!
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-black/30 rounded-xl p-4 border border-gold/25 space-y-2 text-xs text-cream/95">
+            <div class="font-bold text-goldLight">How to host live on GitHub Pages in 60 seconds:</div>
+            <div>1. Click <strong>Download index.html</strong> below.</div>
+            <div>2. Upload/replace <code class="text-goldLight">index.html</code> in your <code class="text-goldLight">shehriahmed/Online-Card</code> repository on GitHub.</div>
+            <div>3. Wait ~30 seconds for GitHub Pages deployment to turn green.</div>
+            <div>4. Open <code class="text-goldLight">https://shehriahmed.github.io/Online-Card/?admin=1</code> to send personalized guest links!</div>
+          </div>
+
+          <button type="button" onclick="downloadGitHubHtml()" class="w-full py-3.5 rounded-xl bg-gold hover:bg-goldLight text-maroonDark font-bold text-xs uppercase tracking-wider shadow-lg transition flex items-center justify-center gap-2 cursor-pointer">
+            <i data-lucide="download" class="w-4 h-4"></i>
+            Download index.html for GitHub
+          </button>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Sticky Bottom Action Bar -->
+    <footer class="shrink-0 bg-creamWarm border-t border-dustyPink/50 px-4 sm:px-6 py-3 flex items-center justify-between gap-2 shadow-[0_-6px_20px_rgba(0,0,0,0.06)] z-20">
+      <button type="button" onclick="resetToDefaults()" class="px-3 py-2 rounded-xl text-maroon/75 hover:bg-dustyPink/30 text-xs font-semibold cursor-pointer">
+        Reset Defaults
+      </button>
+      <div class="flex items-center gap-2">
+        <button type="button" onclick="downloadGitHubHtml()" class="px-3.5 py-2.5 rounded-xl border border-maroon/50 text-maroon hover:bg-dustyPink/20 text-xs font-bold flex items-center gap-1.5 cursor-pointer">
+          <i data-lucide="download" class="w-3.5 h-3.5"></i>
+          <span class="hidden sm:inline">Download</span> index.html
+        </button>
+        <button type="button" onclick="saveAndApplyCustomizations()" class="px-5 py-2.5 rounded-xl bg-maroon hover:bg-maroonDark text-cream text-xs font-bold shadow-md cursor-pointer">
+          Save &amp; Preview Card
+        </button>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- EMBEDDED CONFIGURATION STATE (Serialized on GitHub Export)-->
+  <!-- ========================================================= -->
+  <script id="embeddedConfigJson" type="application/json">
+  {
+    "adminPin": "1234",
+    "defaultGuestBaseUrl": "https://shehriahmed.github.io/Online-Card/",
+    "weddingMode": "single",
+    "palette": "dustyClassic",
+    "envPrimary": "#D4A3A8",
+    "envSecondary": "#C99398",
+    "envLining": "#8C4A52",
+    "envelopeSubtitle": "YOU ARE INVITED",
+    "heroIntro": "We are honored to welcome you to the Wedding ceremony of",
+    "groom1Name": "Groom Name",
+    "groom1Parents": "Son of Mr. & Mrs. Family",
+    "groom1Title": "Qualification | Profession",
+    "bride1Name": "Bride Name",
+    "bride1Parents": "Daughter of Mr. & Mrs. Family",
+    "bride1Title": "Qualification | Profession",
+    "groom2Name": "Second Groom",
+    "groom2Parents": "Son of Mr. & Mrs. Family",
+    "groom2Title": "Qualification | Profession",
+    "bride2Name": "Second Bride",
+    "bride2Parents": "Daughter of Mr. & Mrs. Family",
+    "bride2Title": "Qualification | Profession",
+    "blessingText": "We are honored to welcome you to our Wedding ceremony. As the couple begins their journey together in faith and love, we thank you for being part of this blessed occasion.",
+    "targetDateTime": "2026-09-30T10:30",
+    "scratchDate": "September 30, 2026",
+    "scratchDay": "Wednesday",
+    "scratchTime": "10:30 AM",
+    "scratchCouple2Date": "Couple 2: Oct 01, 2026 • 07:30 PM",
+    "photo1Url": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80",
+    "photo2Url": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80",
+    "timelineSteps": [
+      { "title": "Guest Arrival", "datetime": "Sep 30, 2026, 10:00 AM", "desc": "We warmly welcome you!" },
+      { "title": "Wedding Ceremony", "datetime": "Sep 30, 2026, 10:30 AM", "desc": "Your gracious presence is requested." },
+      { "title": "Reception", "datetime": "Oct 02, 2026, 7:30 PM", "desc": "Your gracious presence is requested at the Reception at 7:30 PM onwards." }
+    ],
+    "celebrationEvents": [
+      { "id": "nikkah", "isDefault": true, "enabled": true, "title": "Nikkah", "datetime": "Sep 27, 2026, 11:30 AM", "location": "Grand Courtyard Mosque", "coupleTag": "Both Couples" },
+      { "id": "mayo", "isDefault": true, "enabled": true, "title": "Mayo", "datetime": "Sep 28, 2026, 7:30 PM", "location": "At Family Residence", "coupleTag": "Both Couples" },
+      { "id": "mehndi", "isDefault": true, "enabled": true, "title": "Mehndi", "datetime": "Sep 29, 2026, 8:30 PM", "location": "At Bride's House", "coupleTag": "Both Couples" },
+      { "id": "barat", "isDefault": true, "enabled": true, "title": "Barat", "datetime": "Sep 30, 2026, 8:00 PM", "location": "At Main Banquet Hall", "coupleTag": "Both Couples" },
+      { "id": "valima", "isDefault": true, "enabled": true, "title": "Valima", "datetime": "Oct 02, 2026, 7:30 PM", "location": "At Grand Reception Hall", "coupleTag": "Both Couples" }
+    ],
+    "hostContacts": [
+      { "name": "Host Name (Father)", "label": "RSVP Coordinator", "phone": "923001234567", "isWhatsApp": true },
+      { "name": "Co-Host Name (Brother)", "label": "Family Contact", "phone": "923217654321", "isWhatsApp": true }
+    ],
+    "venueName": "Grand Royal Banquet Hall",
+    "venueAddress": "Main Boulevard, City Center",
+    "venueMapLink": "https://maps.google.com",
+    "dressWomen": "Elegant formal attire in pastel or jewel tones",
+    "dressMen": "Suit, sherwani, or traditional formal wear",
+    "transportText": "Shuttle service will be available from city center to the venue.",
+    "accommodationText": "Special guest rooms reserved nearby for out-of-town family.",
+    "giftsText": "Your love, blessings, and presence are the greatest gifts we could ask for!"
+  }
+  </script>
+
+  <!-- ========================================================= -->
+  <!-- APPLICATION LOGIC                                         -->
+  <!-- ========================================================= -->
+  <script>
+    const PALETTE_PRESETS = {
+      dustyClassic: { envPrimary: '#D4A3A8', envSecondary: '#C99398', envLining: '#8C4A52' },
+      champagneRose: { envPrimary: '#E3C1B4', envSecondary: '#D2A696', envLining: '#916354' },
+      royalIvory: { envPrimary: '#E8DEC8', envSecondary: '#D6C7A9', envLining: '#8E7D5E' }
+    };
+
+    const embeddedDefaults = JSON.parse(document.getElementById('embeddedConfigJson').textContent);
+    let appConfig = JSON.parse(JSON.stringify(embeddedDefaults));
+    let rsvpRecords = [];
+    let selectedHostIndex = 0;
+    let isAdminUnlocked = false;
+    let footerTapCount = 0;
+    let footerTapTimer = null;
+    let isScratchRevealed = false;
+    let isMusicPlaying = false;
+    let audioCtx = null;
+    let musicInterval = null;
+
+    // Phone Number Sanitizer (Converts Pakistani 03001234567 -> 923001234567, strips + and spaces)
+    function sanitizeWhatsAppPhone(rawPhone) {
+      if (!rawPhone) return '';
+      let digits = String(rawPhone).replace(/\D/g, '');
+      if (digits.startsWith('00')) {
+        digits = digits.slice(2);
+      } else if (digits.startsWith('03') && digits.length === 11) {
+        digits = '92' + digits.slice(1);
+      }
+      return digits;
+    }
+
+    // Unicode-safe Base64 encode/decode for carrying saved config in share URLs
+    function encodeConfigPayload(obj) {
+      try {
+        const compact = {
+          wm: obj.weddingMode,
+          pl: obj.palette,
+          ep: obj.envPrimary,
+          es: obj.envSecondary,
+          el: obj.envLining,
+          g1: obj.groom1Name,
+          g1p: obj.groom1Parents,
+          g1t: obj.groom1Title,
+          b1: obj.bride1Name,
+          b1p: obj.bride1Parents,
+          b1t: obj.bride1Title,
+          g2: obj.groom2Name,
+          g2p: obj.groom2Parents,
+          g2t: obj.groom2Title,
+          b2: obj.bride2Name,
+          b2p: obj.bride2Parents,
+          b2t: obj.bride2Title,
+          bl: obj.blessingText,
+          td: obj.targetDateTime,
+          sd: obj.scratchDate,
+          sdy: obj.scratchDay,
+          st: obj.scratchTime,
+          sc2: obj.scratchCouple2Date,
+          vn: obj.venueName,
+          va: obj.venueAddress,
+          vm: obj.venueMapLink,
+          hc: (obj.hostContacts || []).map(h => ({
+            n: h.name,
+            l: h.label,
+            p: h.phone,
+            w: h.isWhatsApp !== false ? 1 : 0
+          }))
+        };
+        const jsonStr = JSON.stringify(compact);
+        const bytes = new TextEncoder().encode(jsonStr);
+        let bin = '';
+        bytes.forEach(b => { bin += String.fromCharCode(b); });
+        return btoa(bin);
+      } catch (e) {
+        return '';
+      }
+    }
+
+    function decodeConfigPayload(b64Str) {
+      try {
+        const bin = atob(b64Str);
+        const bytes = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        const c = JSON.parse(new TextDecoder().decode(bytes));
+        const mapped = {};
+        if (c.wm) mapped.weddingMode = c.wm;
+        if (c.pl) mapped.palette = c.pl;
+        if (c.ep) mapped.envPrimary = c.ep;
+        if (c.es) mapped.envSecondary = c.es;
+        if (c.el) mapped.envLining = c.el;
+        if (c.g1) mapped.groom1Name = c.g1;
+        if (c.g1p !== undefined) mapped.groom1Parents = c.g1p;
+        if (c.g1t !== undefined) mapped.groom1Title = c.g1t;
+        if (c.b1) mapped.bride1Name = c.b1;
+        if (c.b1p !== undefined) mapped.bride1Parents = c.b1p;
+        if (c.b1t !== undefined) mapped.bride1Title = c.b1t;
+        if (c.g2) mapped.groom2Name = c.g2;
+        if (c.g2p !== undefined) mapped.groom2Parents = c.g2p;
+        if (c.g2t !== undefined) mapped.groom2Title = c.g2t;
+        if (c.b2) mapped.bride2Name = c.b2;
+        if (c.b2p !== undefined) mapped.bride2Parents = c.b2p;
+        if (c.b2t !== undefined) mapped.bride2Title = c.b2t;
+        if (c.bl) mapped.blessingText = c.bl;
+        if (c.td) mapped.targetDateTime = c.td;
+        if (c.sd) mapped.scratchDate = c.sd;
+        if (c.sdy) mapped.scratchDay = c.sdy;
+        if (c.st) mapped.scratchTime = c.st;
+        if (c.sc2) mapped.scratchCouple2Date = c.sc2;
+        if (c.vn) mapped.venueName = c.vn;
+        if (c.va) mapped.venueAddress = c.va;
+        if (c.vm) mapped.venueMapLink = c.vm;
+        if (Array.isArray(c.hc) && c.hc.length > 0) {
+          mapped.hostContacts = c.hc.map(h => ({
+            name: h.n || 'Host',
+            label: h.l || '',
+            phone: h.p || '',
+            isWhatsApp: h.w !== 0
+          }));
+        }
+        return mapped;
+      } catch (e) {
+        return null;
+      }
+    }
+
+    // 1. BOOTSTRAP
+    window.addEventListener('DOMContentLoaded', () => {
+      loadPersistedState();
+      resolveAdminModeFromUrl();
+      applyUrlGuestParams();
+      renderInvitation();
+      initScratchCanvas();
+      createFloatingPetals();
+      startCountdownTimer();
+      setupScrollReveal();
+      bindAdminKeyboardShortcuts();
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    });
+
+    function bindAdminKeyboardShortcuts() {
+      window.addEventListener('keydown', (e) => {
+        if ((e.ctrlKey && e.shiftKey && (e.key === 'E' || e.key === 'e')) || (e.altKey && (e.key === 'A' || e.key === 'a'))) {
+          e.preventDefault();
+          if (isAdminUnlocked) {
+            openCustomizerStudio('couple');
+          } else {
+            openAdminPinModal();
+          }
+        }
+      });
+    }
+
+    function loadPersistedState() {
+      try {
+        // Priority 1: Hash payload (#c=... or #cfg=...) embedded in link
+        if (window.location.hash && window.location.hash.startsWith('#c=')) {
+          const decoded = decodeConfigPayload(decodeURIComponent(window.location.hash.slice(3)));
+          if (decoded) {
+            appConfig = { ...embeddedDefaults, ...decoded };
+          }
+        } else if (window.location.hash && window.location.hash.startsWith('#cfg=')) {
+          const decoded = JSON.parse(decodeURIComponent(atob(window.location.hash.slice(5))));
+          appConfig = { ...embeddedDefaults, ...decoded };
+        } else {
+          // Priority 2: Admin's saved browser localStorage (works even when previewing with ?guest=)
+          const savedCfg = localStorage.getItem('luxury_wedding_cfg_v5');
+          if (savedCfg) {
+            appConfig = { ...embeddedDefaults, ...JSON.parse(savedCfg) };
+          }
+        }
+
+        // Normalize hostContacts so isWhatsApp defaults to true
+        if (!Array.isArray(appConfig.hostContacts) || appConfig.hostContacts.length === 0) {
+          appConfig.hostContacts = JSON.parse(JSON.stringify(embeddedDefaults.hostContacts));
+        } else {
+          appConfig.hostContacts = appConfig.hostContacts.map(h => ({
+            name: h.name || 'Host',
+            label: h.label || '',
+            phone: h.phone || '',
+            isWhatsApp: h.isWhatsApp !== false
+          }));
+        }
+
+        const savedRsvps = localStorage.getItem('luxury_wedding_rsvps_v5');
+        if (savedRsvps) {
+          rsvpRecords = JSON.parse(savedRsvps);
+        }
+      } catch (e) {
+        console.warn('State load fallback:', e);
+      }
+      updateRsvpDashboardTable();
+    }
+
+    // Strict Admin vs Guest Mode Resolution
+    function resolveAdminModeFromUrl() {
+      const params = new URLSearchParams(window.location.search);
+      const hasGuestParam = Boolean((params.get('guest') || '').trim());
+      const wantsAdmin = params.get('admin') === '1';
+
+      if (hasGuestParam) {
+        isAdminUnlocked = false;
+        syncAdminControlsVisibility();
+        return;
+      }
+
+      if (wantsAdmin) {
+        isAdminUnlocked = true;
+        try { sessionStorage.setItem('luxury_wedding_admin_session', 'true'); } catch (e) {}
+        syncAdminControlsVisibility();
+        return;
+      }
+
+      try {
+        isAdminUnlocked = sessionStorage.getItem('luxury_wedding_admin_session') === 'true';
+      } catch (e) {
+        isAdminUnlocked = false;
+      }
+      syncAdminControlsVisibility();
+    }
+
+    function syncAdminControlsVisibility() {
+      const bar = document.getElementById('adminFloatingBar');
+      if (!bar) return;
+      if (isAdminUnlocked) {
+        bar.classList.remove('hidden');
+        bar.style.display = 'flex';
+      } else {
+        bar.style.display = 'none';
+        bar.classList.add('hidden');
+        closeCustomizerStudio();
+      }
+    }
+
+    function handleFooterEmblemTap() {
+      if (isAdminUnlocked) {
+        openCustomizerStudio('couple');
+        return;
+      }
+      footerTapCount += 1;
+      clearTimeout(footerTapTimer);
+      footerTapTimer = setTimeout(() => { footerTapCount = 0; }, 2500);
+      if (footerTapCount === 3 || footerTapCount === 4) {
+        showToast(`Admin unlock: ${5 - footerTapCount} more tap${5 - footerTapCount === 1 ? '' : 's'}...`);
+      } else if (footerTapCount >= 5) {
+        footerTapCount = 0;
+        openAdminPinModal();
+      }
+    }
+
+    function openAdminPinModal() {
+      const modal = document.getElementById('adminPinModal');
+      const input = document.getElementById('adminPinInput');
+      if (modal && input) {
+        input.value = '';
+        modal.classList.remove('hidden');
+        modal.style.display = 'flex';
+        setTimeout(() => input.focus(), 50);
+      }
+    }
+
+    function closeAdminPinModal() {
+      const modal = document.getElementById('adminPinModal');
+      if (modal) {
+        modal.style.display = 'none';
+        modal.classList.add('hidden');
+      }
+    }
+
+    function handleAdminPinSubmit(e) {
+      e.preventDefault();
+      const entered = (document.getElementById('adminPinInput')?.value || '').trim();
+      const expectedPin = String(appConfig.adminPin || embeddedDefaults.adminPin || '1234').trim();
+      if (entered === expectedPin) {
+        isAdminUnlocked = true;
+        try { sessionStorage.setItem('luxury_wedding_admin_session', 'true'); } catch (err) {}
+        closeAdminPinModal();
+        syncAdminControlsVisibility();
+        openCustomizerStudio('couple');
+        showToast('Admin Mode Unlocked!');
+      } else {
+        showToast('Incorrect PIN! Try again.');
+      }
+    }
+
+    function exitAdminMode() {
+      isAdminUnlocked = false;
+      try { sessionStorage.removeItem('luxury_wedding_admin_session'); } catch (err) {}
+      closeCustomizerStudio();
+      syncAdminControlsVisibility();
+      showToast('Switched to Guest View');
+    }
+
+    // 2. PERSONALIZED GUEST CHIP FROM URL (?guest=Ali+Raza&type=family)
+    function applyUrlGuestParams() {
+      const params = new URLSearchParams(window.location.search);
+      const guest = params.get('guest');
+      const typeParam = (params.get('type') || params.get('family') || '').toLowerCase();
+
+      if (guest && guest.trim()) {
+        const cleanGuest = guest.trim();
+        const isFamily = typeParam === 'family' || typeParam === '1';
+        const chipLabel = isFamily
+          ? `Specially Invited: ${cleanGuest} & Family`
+          : `Specially Invited: ${cleanGuest}`;
+
+        document.getElementById('envelopeGuestChipText').textContent = chipLabel;
+        document.getElementById('envelopeGuestBadgeWrap').classList.remove('hidden');
+
+        document.getElementById('guestChipText').textContent = chipLabel;
+        document.getElementById('guestWelcomeChip').classList.remove('hidden');
+
+        document.getElementById('rsvpFullName').value = cleanGuest;
+        const radioVal = isFamily ? 'With Family' : 'Single';
+        const radioEl = document.querySelector(`input[name="inviteGroupType"][value="${radioVal}"]`);
+        if (radioEl) {
+          radioEl.checked = true;
+          handleGroupTypeChange();
+        }
+      }
+    }
+
+    // 3. RENDER ALL INVITATION SECTIONS
+    function renderInvitation() {
+      document.documentElement.style.setProperty('--env-primary', appConfig.envPrimary);
+      document.documentElement.style.setProperty('--env-secondary', appConfig.envSecondary);
+      document.documentElement.style.setProperty('--env-lining', appConfig.envLining || '#8C4A52');
+
+      const coupleNamesCombined = appConfig.weddingMode === 'double'
+        ? `${appConfig.groom1Name} & ${appConfig.bride1Name} | ${appConfig.groom2Name} & ${appConfig.bride2Name}`
+        : `${appConfig.groom1Name} & ${appConfig.bride1Name}`;
+      document.title = `${coupleNamesCombined} — Wedding Invitation`;
+
+      // Envelope & Hero
+      document.getElementById('dispEnvelopeSubtitle').textContent = appConfig.envelopeSubtitle;
+      document.getElementById('dispHeroIntro').textContent = appConfig.heroIntro;
+
+      document.getElementById('dispGroom1Name').textContent = appConfig.groom1Name;
+      document.getElementById('dispGroom1Parents').textContent = appConfig.groom1Parents;
+      document.getElementById('dispGroom1Title').innerHTML = appConfig.groom1Title.replace('|', '<br>');
+      document.getElementById('dispBride1Name').textContent = appConfig.bride1Name;
+      document.getElementById('dispBride1Parents').textContent = appConfig.bride1Parents;
+      document.getElementById('dispBride1Title').innerHTML = appConfig.bride1Title.replace('|', '<br>');
+
+      // Double Wedding Mode
+      const c2Hero = document.getElementById('heroCouple2Wrapper');
+      const c2Scratch = document.getElementById('dispScratchCouple2Date');
+      const c2PhotoWrap = document.getElementById('couple2PhotoWrapper');
+      const p1Cap = document.getElementById('dispPhoto1Caption');
+
+      if (appConfig.weddingMode === 'double') {
+        c2Hero.classList.remove('hidden');
+        c2Scratch.classList.remove('hidden');
+        c2PhotoWrap.classList.remove('hidden');
+        p1Cap.classList.remove('hidden');
+
+        document.getElementById('dispGroom2Name').textContent = appConfig.groom2Name;
+        document.getElementById('dispGroom2Parents').textContent = appConfig.groom2Parents;
+        document.getElementById('dispGroom2Title').innerHTML = appConfig.groom2Title.replace('|', '<br>');
+        document.getElementById('dispBride2Name').textContent = appConfig.bride2Name;
+        document.getElementById('dispBride2Parents').textContent = appConfig.bride2Parents;
+        document.getElementById('dispBride2Title').innerHTML = appConfig.bride2Title.replace('|', '<br>');
+
+        document.getElementById('dispGroom1Name').classList.replace('text-[60px]', 'text-[48px]');
+        document.getElementById('dispBride1Name').classList.replace('text-[60px]', 'text-[48px]');
+        c2Scratch.textContent = appConfig.scratchCouple2Date;
+        p1Cap.textContent = `${appConfig.groom1Name} & ${appConfig.bride1Name}`;
+        document.getElementById('dispPhoto2Caption').textContent = `${appConfig.groom2Name} & ${appConfig.bride2Name}`;
+        document.getElementById('dispCouple2Photo').src = appConfig.photo2Url || embeddedDefaults.photo2Url;
+      } else {
+        c2Hero.classList.add('hidden');
+        c2Scratch.classList.add('hidden');
+        c2PhotoWrap.classList.add('hidden');
+        p1Cap.classList.add('hidden');
+        document.getElementById('dispGroom1Name').classList.replace('text-[48px]', 'text-[60px]');
+        document.getElementById('dispBride1Name').classList.replace('text-[48px]', 'text-[60px]');
+      }
+
+      // Welcome Note & Scratch Date & Photo
+      document.getElementById('dispBlessingText').textContent = appConfig.blessingText;
+      document.getElementById('dispScratchDate').textContent = appConfig.scratchDate;
+      document.getElementById('dispScratchDay').textContent = appConfig.scratchDay;
+      document.getElementById('dispScratchTime').textContent = appConfig.scratchTime;
+      document.getElementById('dispCouple1Photo').src = appConfig.photo1Url;
+
+      // Program Timeline
+      const timelineContainer = document.getElementById('dispProgramTimeline');
+      timelineContainer.innerHTML = (appConfig.timelineSteps || []).map(step => `
+        <div class="relative pl-4">
+          <span class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-maroon ring-4 ring-creamWarm"></span>
+          <h3 class="font-serif font-bold text-[19.5px] text-maroon">${escapeHtml(step.title)}</h3>
+          <p class="font-sans text-[11px] font-semibold text-maroon/75 mt-0.5">${escapeHtml(step.datetime)}</p>
+          <p class="font-serif text-[15px] text-maroon/85 mt-1 leading-snug">${escapeHtml(step.desc)}</p>
+        </div>
+      `).join('');
+
+      // Venue
+      document.getElementById('dispVenueName').textContent = appConfig.venueName;
+      document.getElementById('dispVenueAddress').textContent = appConfig.venueAddress;
+      document.getElementById('dispVenueMapLink').href = appConfig.venueMapLink || '#';
+
+      // Dress Code & Celebrations
+      document.getElementById('dispDressWomen').textContent = appConfig.dressWomen;
+      document.getElementById('dispDressMen').textContent = appConfig.dressMen;
+
+      const activeCelebrations = (appConfig.celebrationEvents || []).filter(ev => ev.enabled);
+      const celebListEl = document.getElementById('dispCelebrationEventsList');
+      if (activeCelebrations.length === 0) {
+        celebListEl.innerHTML = `<p class="font-serif italic text-maroon/70">Celebration schedule to be announced soon.</p>`;
+      } else {
+        celebListEl.innerHTML = activeCelebrations.map((ev, idx) => `
+          ${idx > 0 ? '<div class="w-16 h-[1px] bg-gold/50 mx-auto"></div>' : ''}
+          <div>
+            <div class="flex items-center justify-center gap-2">
+              <h3 class="font-serif font-bold text-[20px] text-maroon">${escapeHtml(ev.title)}</h3>
+              ${appConfig.weddingMode === 'double' && ev.coupleTag ? `<span class="px-2 py-0.5 rounded-full bg-dustyPink/35 text-maroon font-sans text-[9px] font-semibold">${escapeHtml(ev.coupleTag)}</span>` : ''}
+            </div>
+            <p class="font-sans text-[11px] font-semibold text-maroon/80 mt-0.5">${escapeHtml(ev.datetime)}</p>
+            <p class="font-serif italic text-[15px] text-maroon/85 mt-0.5">${escapeHtml(ev.location)}</p>
+          </div>
+        `).join('');
+      }
+
+      // Logistics
+      document.getElementById('dispTransportText').textContent = appConfig.transportText;
+      document.getElementById('dispAccommodationText').textContent = appConfig.accommodationText;
+      document.getElementById('dispGiftsText').textContent = appConfig.giftsText;
+
+      // Interactive Selectable Host Contacts on RSVP Card
+      renderSelectableHostCards();
+
+      // Footer
+      document.getElementById('dispFooterNames').textContent = coupleNamesCombined;
+    }
+
+    function renderSelectableHostCards() {
+      const hosts = appConfig.hostContacts || [];
+      if (hosts.length === 0) return;
+
+      // Default selectedHostIndex to first WhatsApp-enabled host if current isn't WhatsApp
+      if (selectedHostIndex >= hosts.length || hosts[selectedHostIndex]?.isWhatsApp === false) {
+        const firstWaIdx = hosts.findIndex(h => h.isWhatsApp !== false);
+        selectedHostIndex = firstWaIdx !== -1 ? firstWaIdx : 0;
+      }
+
+      const listEl = document.getElementById('dispHostContactsList');
+      const waSvg = `<svg viewBox="0 0 32 32" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M16.04 3.2c-7.07 0-12.8 5.73-12.8 12.8 0 2.26.59 4.46 1.71 6.4L3.13 29l6.77-1.78a12.76 12.76 0 0 0 6.14 1.56h.01c7.07 0 12.8-5.73 12.8-12.8 0-3.42-1.33-6.64-3.75-9.05A12.72 12.72 0 0 0 16.04 3.2zm0 23.43h-.01a10.6 10.6 0 0 1-5.41-1.48l-.39-.23-4.02 1.05 1.07-3.92-.25-.4a10.62 10.62 0 0 1-1.63-5.65c0-5.86 4.77-10.63 10.64-10.63 2.84 0 5.51 1.11 7.52 3.12a10.56 10.56 0 0 1 3.11 7.52c0 5.86-4.77 10.62-10.63 10.62zm5.83-7.96c-.32-.16-1.89-.93-2.18-1.04-.29-.11-.51-.16-.72.16-.21.32-.82 1.04-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.73-.99-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.15 3.09 1.31 3.3c.16.21 2.26 3.45 5.47 4.84.76.33 1.36.53 1.82.68.77.24 1.46.21 2.01.13.61-.09 1.89-.77 2.16-1.52.27-.75.27-1.39.19-1.52-.08-.13-.29-.21-.61-.37z"/></svg>`;
+
+      listEl.innerHTML = hosts.map((h, idx) => {
+        const isWa = h.isWhatsApp !== false;
+        const isSelected = isWa && idx === selectedHostIndex;
+        const cleanNum = sanitizeWhatsAppPhone(h.phone);
+        const displayPhone = cleanNum ? `+${cleanNum}` : (h.phone || '');
+
+        if (isWa) {
+          return `
+            <div onclick="selectRsvpHost(${idx})"
+              class="flex items-center justify-between gap-2.5 p-3 rounded-xl border transition cursor-pointer ${isSelected ? 'bg-maroon text-cream border-gold shadow-md ring-1 ring-gold/60' : 'bg-white text-maroon border-dustyPink/70 hover:border-maroon/60'}">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <div class="w-8 h-8 rounded-full flex items-center justify-center shrink-0 ${isSelected ? 'bg-[#25D366] text-white shadow' : 'bg-[#25D366]/15 text-[#1DA851]'}">
+                  ${waSvg}
+                </div>
+                <div class="min-w-0">
+                  <div class="font-bold text-xs truncate ${isSelected ? 'text-goldLight' : 'text-maroon'}">${escapeHtml(h.name)}</div>
+                  <div class="text-[10.5px] truncate ${isSelected ? 'text-cream/90' : 'text-maroon/75'}">
+                    ${h.label ? escapeHtml(h.label) + ' • ' : ''}<span class="font-semibold">${escapeHtml(displayPhone)}</span>
+                  </div>
+                </div>
+              </div>
+              <div class="flex items-center gap-1.5 shrink-0">
+                <span class="px-2 py-0.5 rounded-full text-[9px] font-bold uppercase tracking-wider flex items-center gap-1 ${isSelected ? 'bg-gold text-maroonDark' : 'bg-emerald-50 text-emerald-800 border border-emerald-200'}">
+                  ${isSelected ? '✓ Selected' : 'WhatsApp'}
+                </span>
+              </div>
+            </div>
+          `;
+        } else {
+          return `
+            <div class="flex items-center justify-between gap-2.5 p-3 rounded-xl border border-dustyPink/50 bg-creamWarm/50 text-maroon/80">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <div class="w-8 h-8 rounded-full bg-dustyPink/30 text-maroon flex items-center justify-center shrink-0 text-xs font-bold">
+                  ☎
+                </div>
+                <div class="min-w-0">
+                  <div class="font-bold text-xs truncate text-maroon">${escapeHtml(h.name)}</div>
+                  <div class="text-[10.5px] truncate text-maroon/70">
+                    ${h.label ? escapeHtml(h.label) + ' • ' : ''}<span class="font-semibold">${escapeHtml(displayPhone)}</span>
+                  </div>
+                </div>
+              </div>
+              <a href="tel:+${escapeHtml(cleanNum)}" class="px-2.5 py-1 rounded-lg bg-white border border-dustyPink text-maroon text-[9.5px] font-bold uppercase shrink-0">
+                Call Only
+              </a>
+            </div>
+          `;
+        }
+      }).join('');
+    }
+
+    function selectRsvpHost(idx) {
+      const hosts = appConfig.hostContacts || [];
+      if (hosts[idx] && hosts[idx].isWhatsApp === false) {
+        showToast('This number is marked Call Only. Select a WhatsApp host.');
+        return;
+      }
+      selectedHostIndex = idx;
+      renderSelectableHostCards();
+    }
+
+    // 4. 3D ENVELOPE OPEN / REPLAY ANIMATION
+    function openEnvelope() {
+      const stage = document.getElementById('envelopeStage');
+      stage.classList.add('opening');
+
+      if (!isMusicPlaying) {
+        startRomanticMusic();
+      }
+
+      setTimeout(() => {
+        stage.classList.add('opened');
+        const replayBtn = document.getElementById('replayEnvelopeBtn');
+        replayBtn.classList.remove('opacity-0', 'pointer-events-none');
+      }, 1150);
+    }
+
+    function closeEnvelope() {
+      const stage = document.getElementById('envelopeStage');
+      document.getElementById('cardScrollContainer').scrollTo({ top: 0, behavior: 'instant' });
+      stage.classList.remove('opened');
+      setTimeout(() => {
+        stage.classList.remove('opening');
+        const replayBtn = document.getElementById('replayEnvelopeBtn');
+        replayBtn.classList.add('opacity-0', 'pointer-events-none');
+      }, 60);
+    }
+
+    // 5. INTERACTIVE GLITTER HEART SCRATCH CANVAS
+    function initScratchCanvas() {
+      const canvas = document.getElementById('scratchCanvas');
+      const ctx = canvas.getContext('2d');
+      const w = canvas.width;
+      const h = canvas.height;
+      isScratchRevealed = false;
+      canvas.style.opacity = '1';
+      canvas.style.pointerEvents = 'auto';
+
+      ctx.globalCompositeOperation = 'source-over';
+      ctx.clearRect(0, 0, w, h);
+
+      ctx.save();
+      drawHeartPath(ctx, w / 2, h * 0.24, w * 0.88, h * 0.84);
+      ctx.clip();
+
+      const grad = ctx.createLinearGradient(0, 0, w, h);
+      grad.addColorStop(0, '#E8BCC0');
+      grad.addColorStop(0.35, '#D4A3A8');
+      grad.addColorStop(0.7, '#A65D66');
+      grad.addColorStop(1, '#C99398');
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, w, h);
+
+      for (let i = 0; i < 1700; i++) {
+        const gx = Math.random() * w;
+        const gy = Math.random() * h;
+        const r = Math.random() * 1.65;
+        ctx.fillStyle = Math.random() > 0.45 ? 'rgba(255, 250, 230, 0.65)' : 'rgba(92, 30, 38, 0.25)';
+        ctx.beginPath();
+        ctx.arc(gx, gy, r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      ctx.strokeStyle = 'rgba(243, 229, 171, 0.8)';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      ctx.fillStyle = 'rgba(253, 251, 247, 0.95)';
+      ctx.font = 'italic 17px "Cormorant Garamond", serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('Scratch Here', w / 2, h * 0.54);
+      ctx.restore();
+
+      let isDrawing = false;
+      const getPos = (e) => {
+        const rect = canvas.getBoundingClientRect();
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+        return {
+          x: (clientX - rect.left) * (w / rect.width),
+          y: (clientY - rect.top) * (h / rect.height)
+        };
+      };
+
+      const scratch = (e) => {
+        if (!isDrawing || isScratchRevealed) return;
+        const pos = getPos(e);
+        ctx.globalCompositeOperation = 'destination-out';
+        ctx.beginPath();
+        ctx.arc(pos.x, pos.y, 23, 0, Math.PI * 2);
+        ctx.fill();
+        checkScratchThreshold(ctx, w, h);
+      };
+
+      canvas.onmousedown = (e) => { isDrawing = true; scratch(e); };
+      canvas.onmousemove = scratch;
+      window.addEventListener('mouseup', () => { isDrawing = false; });
+      canvas.ontouchstart = (e) => { isDrawing = true; scratch(e); };
+      canvas.ontouchmove = (e) => { e.preventDefault(); scratch(e); };
+      canvas.ontouchend = () => { isDrawing = false; };
+    }
+
+    function drawHeartPath(ctx, topX, topY, width, height) {
+      ctx.beginPath();
+      const topCurveHeight = height * 0.3;
+      ctx.moveTo(topX, topY + topCurveHeight);
+      ctx.bezierCurveTo(topX, topY, topX - width / 2, topY, topX - width / 2, topY + topCurveHeight);
+      ctx.bezierCurveTo(topX - width / 2, topY + (height + topCurveHeight) / 2, topX, topY + (height + topCurveHeight) / 1.35, topX, topY + height);
+      ctx.bezierCurveTo(topX, topY + (height + topCurveHeight) / 1.35, topX + width / 2, topY + (height + topCurveHeight) / 2, topX + width / 2, topY + topCurveHeight);
+      ctx.bezierCurveTo(topX + width / 2, topY, topX, topY, topX, topY + topCurveHeight);
+      ctx.closePath();
+    }
+
+    function checkScratchThreshold(ctx, w, h) {
+      const data = ctx.getImageData(0, 0, w, h).data;
+      let cleared = 0;
+      const sampled = data.length / 16;
+      for (let i = 3; i < data.length; i += 16) {
+        if (data[i] < 128) cleared++;
+      }
+      if (cleared / sampled > 0.38) revealScratchHeart();
+    }
+
+    function revealScratchHeart() {
+      if (isScratchRevealed) return;
+      isScratchRevealed = true;
+      const canvas = document.getElementById('scratchCanvas');
+      canvas.style.opacity = '0';
+      canvas.style.pointerEvents = 'none';
+      triggerConfettiCelebration();
+    }
+
+    // 6. FLOATING ROSE PETALS & CONFETTI CELEBRATION
+    function createFloatingPetals() {
+      const container = document.getElementById('petalsContainer');
+      container.innerHTML = '';
+      for (let i = 0; i < 14; i++) {
+        const petal = document.createElement('div');
+        petal.className = 'petal';
+        petal.style.left = `${Math.random() * 100}%`;
+        petal.style.animationDuration = `${8 + Math.random() * 9}s`;
+        petal.style.animationDelay = `${Math.random() * 7}s`;
+        petal.innerHTML = `<svg width="14" height="14" viewBox="0 0 20 20"><path d="M10,2 C15,5 18,12 10,18 C2,12 5,5 10,2 Z" fill="${i % 2 === 0 ? '#D4A3A8' : '#C99398'}" fill-opacity="0.6"/></svg>`;
+        container.appendChild(petal);
+      }
+    }
+
+    function triggerConfettiCelebration() {
+      const container = document.getElementById('petalsContainer');
+      const colors = ['#D4AF37', '#5C1E26', '#D4A3A8', '#F3E5AB'];
+      for (let i = 0; i < 26; i++) {
+        const p = document.createElement('div');
+        p.className = 'petal';
+        p.style.left = `${15 + Math.random() * 70}%`;
+        p.style.top = '32%';
+        p.style.animationDuration = `${2.5 + Math.random() * 2.5}s`;
+        const col = colors[i % colors.length];
+        p.innerHTML = i % 2 === 0
+          ? `<svg width="14" height="14" viewBox="0 0 20 20"><path d="M10,2 C15,5 18,12 10,18 C2,12 5,5 10,2 Z" fill="${col}" fill-opacity="0.85"/></svg>`
+          : `<div style="width:7px;height:7px;background:${col};border-radius:2px;"></div>`;
+        container.appendChild(p);
+        setTimeout(() => p.remove(), 5000);
+      }
+    }
+
+    // 7. LIVE COUNTDOWN TIMER
+    function startCountdownTimer() {
+      const update = () => {
+        const target = new Date(appConfig.targetDateTime).getTime();
+        const diff = Math.max(0, target - Date.now());
+        document.getElementById('cdDays').textContent = String(Math.floor(diff / 86400000)).padStart(2, '0');
+        document.getElementById('cdHours').textContent = String(Math.floor((diff / 3600000) % 24)).padStart(2, '0');
+        document.getElementById('cdMinutes').textContent = String(Math.floor((diff / 60000) % 60)).padStart(2, '0');
+        document.getElementById('cdSeconds').textContent = String(Math.floor((diff / 1000) % 60)).padStart(2, '0');
+      };
+      update();
+      setInterval(update, 1000);
+    }
+
+    // 8. SUBTLE BACKGROUND PIANO ARPEGGIO
+    function toggleMusic() {
+      isMusicPlaying ? stopRomanticMusic() : startRomanticMusic();
+    }
+
+    function startRomanticMusic() {
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        isMusicPlaying = true;
+        document.getElementById('musicIconOff').classList.add('hidden');
+        document.getElementById('musicIconOn').classList.remove('hidden');
+
+        const notes = [261.63, 329.63, 392.00, 493.88, 523.25, 493.88, 392.00, 329.63,
+                       220.00, 261.63, 329.63, 392.00, 440.00, 392.00, 329.63, 261.63];
+        let step = 0;
+        const playNote = () => {
+          if (!isMusicPlaying || !audioCtx) return;
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(notes[step % notes.length], audioCtx.currentTime);
+          gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.04, audioCtx.currentTime + 0.08);
+          gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 1.4);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start();
+          osc.stop(audioCtx.currentTime + 1.45);
+          step++;
+        };
+        playNote();
+        musicInterval = setInterval(playNote, 650);
+      } catch (e) {}
+    }
+
+    function stopRomanticMusic() {
+      isMusicPlaying = false;
+      clearInterval(musicInterval);
+      document.getElementById('musicIconOff').classList.remove('hidden');
+      document.getElementById('musicIconOn').classList.add('hidden');
+    }
+
+    function setupScrollReveal() {
+      const container = document.getElementById('cardScrollContainer');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) entry.target.classList.add('visible');
+        });
+      }, { root: container, threshold: 0.12 });
+      document.querySelectorAll('.reveal-section').forEach(sec => observer.observe(sec));
+    }
+
+    // 9. GUEST -> HOST DIRECT WHATSAPP RSVP CONFIRMATION
+    function toggleAttendingGroupFields() {
+      const status = document.querySelector('input[name="rsvpAttendanceRadio"]:checked')?.value || 'Attending';
+      const box = document.getElementById('attendingGroupContainer');
+      if (status === 'Attending') {
+        box.classList.remove('hidden');
+      } else {
+        box.classList.add('hidden');
+      }
+    }
+
+    function handleGroupTypeChange() {
+      const groupType = document.querySelector('input[name="inviteGroupType"]:checked')?.value;
+      const container = document.getElementById('familyMembersContainer');
+      if (groupType === 'With Family' && container.children.length === 0) {
+        addFamilyMemberField();
+      }
+      updateTotalGuestsCount();
+    }
+
+    function addFamilyMemberField() {
+      const container = document.getElementById('familyMembersContainer');
+      const memberNumber = container.children.length + 2;
+      const row = document.createElement('div');
+      row.className = 'flex items-center gap-1.5';
+      row.innerHTML = `
+        <input type="text" placeholder="Person ${memberNumber} Full Name" oninput="updateTotalGuestsCount()"
+          class="family-member-input w-full px-3 py-2 rounded-lg border border-dustyPink bg-white text-xs text-maroon outline-none focus:border-maroon" />
+        <button type="button" onclick="this.parentElement.remove(); updateTotalGuestsCount();" class="w-8 h-8 rounded-lg bg-dustyPink/40 text-maroon hover:bg-dustyPink flex items-center justify-center shrink-0 cursor-pointer">✕</button>
+      `;
+      container.appendChild(row);
+      updateTotalGuestsCount();
+    }
+
+    function updateTotalGuestsCount() {
+      const extraCount = document.querySelectorAll('.family-member-input').length;
+      const total = 1 + extraCount;
+      document.getElementById('totalGuestsCountLabel').textContent = `${total} ${total === 1 ? 'Person' : 'Persons'}`;
+    }
+
+    function handleWhatsAppRsvpSubmit(e) {
+      e.preventDefault();
+
+      const hosts = appConfig.hostContacts || [];
+      const host = hosts[selectedHostIndex] || hosts[0] || { name: 'Host', phone: '' };
+      const cleanHostPhone = sanitizeWhatsAppPhone(host.phone);
+
+      const fullName = document.getElementById('rsvpFullName').value.trim();
+      const email = document.getElementById('rsvpEmail').value.trim();
+      const status = document.querySelector('input[name="rsvpAttendanceRadio"]:checked')?.value || 'Attending';
+      const groupType = document.querySelector('input[name="inviteGroupType"]:checked')?.value || 'Single';
+      const message = document.getElementById('rsvpMessage').value.trim();
+
+      const extraMembers = Array.from(document.querySelectorAll('.family-member-input'))
+        .map(inp => inp.value.trim())
+        .filter(Boolean);
+
+      const allMembers = status === 'Attending' ? [fullName, ...extraMembers] : [];
+
+      const record = {
+        id: 'rsvp-' + Date.now(),
+        hostName: host.name,
+        hostPhone: cleanHostPhone,
+        fullName,
+        email,
+        status,
+        groupType,
+        members: allMembers,
+        totalCount: allMembers.length,
+        message,
+        date: new Date().toLocaleDateString()
+      };
+
+      rsvpRecords.unshift(record);
+      try {
+        localStorage.setItem('luxury_wedding_rsvps_v5', JSON.stringify(rsvpRecords));
+      } catch (err) {}
+      updateRsvpDashboardTable();
+
+      const coupleTitle = appConfig.weddingMode === 'double'
+        ? `${appConfig.groom1Name} & ${appConfig.bride1Name} and ${appConfig.groom2Name} & ${appConfig.bride2Name}`
+        : `${appConfig.groom1Name} & ${appConfig.bride1Name}`;
+
+      const lines = [
+        `*Assalam-o-Alaikum ${host.name}!* ✨`,
+        `RSVP Confirmation for the Wedding of *${coupleTitle}* (${appConfig.scratchDate}):`,
+        ``,
+        `👤 *Guest Name:* ${record.fullName}`,
+        record.email ? `📞 *Guest Contact:* ${record.email}` : '',
+        `📌 *Attendance:* ${record.status === 'Attending' ? '✅ YES, HAPPILY ATTENDING' : '❌ REGRETFULLY UNABLE TO ATTEND'}`
+      ].filter(Boolean);
+
+      if (record.status === 'Attending') {
+        lines.push(`🎟️ *Party Type:* ${record.groupType}`);
+        lines.push(`👥 *Total Guests:* ${record.totalCount} ${record.totalCount === 1 ? 'Person' : 'Persons'}`);
+        if (record.members.length > 0) {
+          lines.push(`📋 *Attendee Names:*`);
+          record.members.forEach((m, i) => lines.push(`   ${i + 1}. ${m}`));
+        }
+      }
+
+      if (record.message) {
+        lines.push(`💌 *Dua & Wishes:* ${record.message}`);
+      }
+
+      const encodedText = encodeURIComponent(lines.join('\n'));
+      const waUrl = cleanHostPhone
+        ? `https://wa.me/${cleanHostPhone}?text=${encodedText}`
+        : `https://api.whatsapp.com/send?text=${encodedText}`;
+
+      const receiptBox = document.getElementById('rsvpFallbackReceipt');
+      document.getElementById('rsvpReceiptHeading').textContent = `RSVP Ready to Send to ${host.name}!`;
+      document.getElementById('rsvpReceiptHostName').textContent = `${host.name} (+${cleanHostPhone})`;
+      const fallbackAnchor = document.getElementById('rsvpDirectFallbackLink');
+      fallbackAnchor.href = waUrl;
+      receiptBox.classList.remove('hidden');
+
+      if (status === 'Attending') triggerConfettiCelebration();
+      showToast(`Opening ${host.name}'s WhatsApp...`);
+
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+    }
+
+    // 10. FULL-SCREEN CUSTOMIZER STUDIO CONTROLS
+    function openCustomizerStudio(initialTab = 'couple') {
+      if (!isAdminUnlocked) {
+        openAdminPinModal();
+        return;
+      }
+      populateAdminFields();
+      const studio = document.getElementById('customizerStudio');
+      if (!studio) return;
+      studio.classList.remove('hidden');
+      studio.classList.add('open');
+      studio.style.display = 'flex';
+      document.body.style.overflow = 'hidden';
+      switchStudioTab(initialTab);
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    }
+
+    function closeCustomizerStudio() {
+      const studio = document.getElementById('customizerStudio');
+      if (!studio) return;
+      studio.classList.remove('open');
+      studio.style.display = 'none';
+      document.body.style.overflow = '';
+    }
+
+    function switchStudioTab(tab) {
+      document.querySelectorAll('.studio-panel').forEach(p => p.classList.add('hidden'));
+      document.querySelectorAll('.studio-tab').forEach(b => {
+        b.classList.remove('bg-maroon', 'text-cream', 'font-bold', 'shadow-sm');
+        b.classList.add('bg-white', 'text-maroon', 'font-semibold', 'border', 'border-dustyPink/60');
+      });
+
+      document.getElementById(`studioPanel-${tab}`).classList.remove('hidden');
+      const activeBtn = document.getElementById(`studioTab-${tab}`);
+      activeBtn.classList.add('bg-maroon', 'text-cream', 'font-bold', 'shadow-sm');
+      activeBtn.classList.remove('bg-white', 'text-maroon', 'font-semibold', 'border', 'border-dustyPink/60');
+
+      const scrollBody = document.getElementById('studioScrollBody');
+      if (scrollBody) scrollBody.scrollTop = 0;
+
+      if (tab === 'whatsapp') {
+        initHostedBaseUrlField();
+        refreshWhatsAppInvitePreview();
+      }
+    }
+
+    function setWeddingMode(mode) {
+      appConfig.weddingMode = mode;
+      const btnSingle = document.getElementById('btnModeSingle');
+      const btnDouble = document.getElementById('btnModeDouble');
+      const c2Box = document.getElementById('adminCouple2Section');
+
+      if (mode === 'double') {
+        btnDouble.classList.add('bg-maroon', 'text-cream');
+        btnSingle.classList.remove('bg-maroon', 'text-cream');
+        c2Box.classList.remove('hidden');
+      } else {
+        btnSingle.classList.add('bg-maroon', 'text-cream');
+        btnDouble.classList.remove('bg-maroon', 'text-cream');
+        c2Box.classList.add('hidden');
+      }
+      renderAdminEventsEditor();
+    }
+
+    function applyPalettePreset(key) {
+      const p = PALETTE_PRESETS[key];
+      if (!p) return;
+      appConfig.palette = key;
+      appConfig.envPrimary = p.envPrimary;
+      appConfig.envSecondary = p.envSecondary;
+      appConfig.envLining = p.envLining;
+      renderInvitation();
+      showToast('Palette updated!');
+    }
+
+    function populateAdminFields() {
+      setWeddingMode(appConfig.weddingMode || 'single');
+      document.getElementById('cfgAdminPin').value = appConfig.adminPin || '1234';
+
+      document.getElementById('cfgGroom1Name').value = appConfig.groom1Name;
+      document.getElementById('cfgGroom1Parents').value = appConfig.groom1Parents;
+      document.getElementById('cfgGroom1Title').value = appConfig.groom1Title;
+      document.getElementById('cfgBride1Name').value = appConfig.bride1Name;
+      document.getElementById('cfgBride1Parents').value = appConfig.bride1Parents;
+      document.getElementById('cfgBride1Title').value = appConfig.bride1Title;
+
+      document.getElementById('cfgGroom2Name').value = appConfig.groom2Name;
+      document.getElementById('cfgGroom2Parents').value = appConfig.groom2Parents;
+      document.getElementById('cfgGroom2Title').value = appConfig.groom2Title;
+      document.getElementById('cfgBride2Name').value = appConfig.bride2Name;
+      document.getElementById('cfgBride2Parents').value = appConfig.bride2Parents;
+      document.getElementById('cfgBride2Title').value = appConfig.bride2Title;
+      document.getElementById('cfgScratchCouple2Date').value = appConfig.scratchCouple2Date;
+      document.getElementById('cfgPhoto2Url').value = appConfig.photo2Url;
+
+      document.getElementById('cfgTargetDateTime').value = appConfig.targetDateTime;
+      document.getElementById('cfgScratchDate').value = appConfig.scratchDate;
+      document.getElementById('cfgScratchDay').value = appConfig.scratchDay;
+      document.getElementById('cfgScratchTime').value = appConfig.scratchTime;
+      document.getElementById('cfgPhoto1Url').value = appConfig.photo1Url;
+      document.getElementById('cfgBlessingText').value = appConfig.blessingText;
+
+      document.getElementById('cfgVenueName').value = appConfig.venueName;
+      document.getElementById('cfgVenueMapLink').value = appConfig.venueMapLink;
+      document.getElementById('cfgVenueAddress').value = appConfig.venueAddress;
+      document.getElementById('cfgDressWomen').value = appConfig.dressWomen;
+      document.getElementById('cfgDressMen').value = appConfig.dressMen;
+      document.getElementById('cfgTransportText').value = appConfig.transportText;
+      document.getElementById('cfgAccommodationText').value = appConfig.accommodationText;
+      document.getElementById('cfgGiftsText').value = appConfig.giftsText;
+
+      renderAdminEventsEditor();
+      renderAdminTimelineEditor();
+      renderAdminHostContactsEditor();
+      updateRsvpDashboardTable();
+    }
+
+    // Events Toggles (Nikkah, Mayo, Mehndi, Barat, Valima + Custom)
+    function renderAdminEventsEditor() {
+      const container = document.getElementById('adminCelebrationEventsList');
+      if (!container) return;
+      container.innerHTML = appConfig.celebrationEvents.map((ev, idx) => `
+        <div class="p-3.5 rounded-2xl border ${ev.enabled ? 'bg-cream/60 border-gold/60' : 'bg-stone-100/80 border-stone-200 opacity-75'} space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5 flex-wrap">
+              <label class="relative inline-flex items-center cursor-pointer">
+                <input type="checkbox" ${ev.enabled ? 'checked' : ''} onchange="toggleCelebrationEvent(${idx}, this.checked)" class="sr-only peer">
+                <div class="w-10 h-5 bg-stone-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-maroon"></div>
+              </label>
+              <input type="text" value="${escapeHtml(ev.title)}" onchange="appConfig.celebrationEvents[${idx}].title=this.value" class="font-bold text-sm text-maroon bg-transparent border-b border-dashed border-maroon/40 focus:border-maroon outline-none" />
+              ${ev.isDefault ? '<span class="px-2 py-0.5 rounded bg-dustyPink/35 text-maroon text-[9px] font-semibold">Preset</span>' : '<span class="px-2 py-0.5 rounded bg-gold/25 text-maroon text-[9px] font-semibold">Custom</span>'}
+            </div>
+            ${!ev.isDefault ? `<button type="button" onclick="deleteCelebrationEvent(${idx})" class="text-rose-700 hover:underline text-xs font-bold cursor-pointer">Remove</button>` : ''}
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <input type="text" value="${escapeHtml(ev.datetime)}" onchange="appConfig.celebrationEvents[${idx}].datetime=this.value" placeholder="Date & Time" class="px-3 py-2 rounded-xl border border-dustyPink/70 bg-white" />
+            <input type="text" value="${escapeHtml(ev.location)}" onchange="appConfig.celebrationEvents[${idx}].location=this.value" placeholder="Venue / Location" class="px-3 py-2 rounded-xl border border-dustyPink/70 bg-white" />
+          </div>
+
+          ${appConfig.weddingMode === 'double' ? `
+            <div class="flex items-center gap-2">
+              <span class="text-[11px] font-semibold">Couple Tag:</span>
+              <select onchange="appConfig.celebrationEvents[${idx}].coupleTag=this.value" class="px-3 py-1.5 rounded-xl border border-dustyPink bg-white text-[11px]">
+                <option value="Both Couples" ${ev.coupleTag === 'Both Couples' ? 'selected' : ''}>Both Couples</option>
+                <option value="${escapeHtml(appConfig.groom1Name)} & ${escapeHtml(appConfig.bride1Name)}" ${ev.coupleTag === `${appConfig.groom1Name} & ${appConfig.bride1Name}` ? 'selected' : ''}>${escapeHtml(appConfig.groom1Name)} &amp; ${escapeHtml(appConfig.bride1Name)}</option>
+                <option value="${escapeHtml(appConfig.groom2Name)} & ${escapeHtml(appConfig.bride2Name)}" ${ev.coupleTag === `${appConfig.groom2Name} & ${appConfig.bride2Name}` ? 'selected' : ''}>${escapeHtml(appConfig.groom2Name)} &amp; ${escapeHtml(appConfig.bride2Name)}</option>
+              </select>
+            </div>
+          ` : ''}
+        </div>
+      `).join('');
+    }
+
+    function toggleCelebrationEvent(idx, checked) {
+      appConfig.celebrationEvents[idx].enabled = checked;
+      renderAdminEventsEditor();
+    }
+
+    function addCustomCelebrationEvent() {
+      appConfig.celebrationEvents.push({
+        id: 'custom-' + Date.now(),
+        isDefault: false,
+        enabled: true,
+        title: 'Dholki Night',
+        datetime: 'Sep 26, 2026, 8:30 PM',
+        location: 'At Family Courtyard',
+        coupleTag: 'Both Couples'
+      });
+      renderAdminEventsEditor();
+    }
+
+    function deleteCelebrationEvent(idx) {
+      appConfig.celebrationEvents.splice(idx, 1);
+      renderAdminEventsEditor();
+    }
+
+    function renderAdminTimelineEditor() {
+      const container = document.getElementById('adminTimelineStepsList');
+      if (!container) return;
+      container.innerHTML = (appConfig.timelineSteps || []).map((step, idx) => `
+        <div class="p-3 bg-creamWarm/60 rounded-xl border border-dustyPink/70 grid grid-cols-1 sm:grid-cols-3 gap-2">
+          <input type="text" value="${escapeHtml(step.title)}" onchange="appConfig.timelineSteps[${idx}].title=this.value" placeholder="Step Title" class="px-3 py-2 rounded-xl border border-dustyPink bg-white font-semibold" />
+          <input type="text" value="${escapeHtml(step.datetime)}" onchange="appConfig.timelineSteps[${idx}].datetime=this.value" placeholder="Date & Time" class="px-3 py-2 rounded-xl border border-dustyPink bg-white" />
+          <div class="flex gap-1.5">
+            <input type="text" value="${escapeHtml(step.desc)}" onchange="appConfig.timelineSteps[${idx}].desc=this.value" placeholder="Short Description" class="w-full px-3 py-2 rounded-xl border border-dustyPink bg-white" />
+            <button type="button" onclick="removeTimelineStep(${idx})" class="px-2.5 rounded-xl bg-dustyPink/35 text-maroon hover:bg-dustyPink font-bold cursor-pointer">✕</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function addTimelineStep() {
+      if (!Array.isArray(appConfig.timelineSteps)) appConfig.timelineSteps = [];
+      appConfig.timelineSteps.push({ title: 'Celebration Dinner', datetime: 'Oct 02, 2026, 8:30 PM', desc: 'Dinner & festivities with family.' });
+      renderAdminTimelineEditor();
+    }
+
+    function removeTimelineStep(idx) {
+      appConfig.timelineSteps.splice(idx, 1);
+      renderAdminTimelineEditor();
+    }
+
+    // Host Contacts Editor (With WhatsApp Toggle)
+    function renderAdminHostContactsEditor() {
+      const container = document.getElementById('adminHostContactsContainer');
+      container.innerHTML = appConfig.hostContacts.map((h, idx) => {
+        const isWa = h.isWhatsApp !== false;
+        return `
+          <div class="p-3.5 bg-creamWarm/60 rounded-xl border border-dustyPink/70 space-y-2.5">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <input type="text" value="${escapeHtml(h.name)}" onchange="appConfig.hostContacts[${idx}].name=this.value; persistConfigSilently();" placeholder="Host Name (e.g. Father / Brother)" class="px-3 py-2 rounded-xl border border-dustyPink bg-white text-xs font-semibold" />
+              <input type="text" value="${escapeHtml(h.label)}" onchange="appConfig.hostContacts[${idx}].label=this.value; persistConfigSilently();" placeholder="Relation / Role (Optional)" class="px-3 py-2 rounded-xl border border-dustyPink bg-white text-xs" />
+              <input type="tel" value="${escapeHtml(h.phone)}" onchange="appConfig.hostContacts[${idx}].phone=this.value; persistConfigSilently();" placeholder="Phone (03001234567 or 92300...)" class="px-3 py-2 rounded-xl border border-dustyPink bg-white text-xs font-semibold" />
+            </div>
+            <div class="flex items-center justify-between pt-1">
+              <label class="inline-flex items-center gap-2 cursor-pointer select-none">
+                <input type="checkbox" ${isWa ? 'checked' : ''} onchange="appConfig.hostContacts[${idx}].isWhatsApp=this.checked; persistConfigSilently();" class="w-4 h-4 accent-[#25D366] rounded cursor-pointer" />
+                <span class="text-[11px] font-bold ${isWa ? 'text-emerald-800' : 'text-maroon/65'}">
+                  ${isWa ? '✓ Available on WhatsApp (Shows WhatsApp Icon to Guests)' : 'Call Only (No WhatsApp Icon)'}
+                </span>
+              </label>
+              ${appConfig.hostContacts.length > 1 ? `<button type="button" onclick="removeHostContact(${idx})" class="px-2.5 py-1 rounded-lg text-rose-700 hover:bg-dustyPink/30 text-[11px] font-bold cursor-pointer">Remove</button>` : ''}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function addHostContact() {
+      appConfig.hostContacts.push({ name: 'Family Host', label: 'RSVP Coordinator', phone: '923000000000', isWhatsApp: true });
+      renderAdminHostContactsEditor();
+      persistConfigSilently();
+    }
+
+    function removeHostContact(idx) {
+      appConfig.hostContacts.splice(idx, 1);
+      renderAdminHostContactsEditor();
+      persistConfigSilently();
+    }
+
+    function persistConfigSilently() {
+      try {
+        localStorage.setItem('luxury_wedding_cfg_v5', JSON.stringify(appConfig));
+      } catch (e) {}
+      renderInvitation();
+    }
+
+    // 11. HOST -> GUEST PERSONALIZED WHATSAPP INVITE GENERATOR
+    function initHostedBaseUrlField() {
+      const input = document.getElementById('genHostedBaseUrl');
+      const notice = document.getElementById('sandboxUrlNotice');
+      const preferredUrl = appConfig.defaultGuestBaseUrl || 'https://shehriahmed.github.io/Online-Card/';
+      const currentUrl = window.location.href.split('#')[0].split('?')[0];
+
+      if (!input.value) {
+        if (currentUrl.includes('shehriahmed.github.io/Online-Card')) {
+          input.value = currentUrl;
+        } else {
+          input.value = preferredUrl;
+        }
+      }
+
+      if (currentUrl.startsWith('http://') || currentUrl.startsWith('https://')) {
+        if (currentUrl.includes('googleusercontent') || currentUrl.includes('localhost') || currentUrl.includes('127.0.0.1')) {
+          notice.classList.remove('hidden');
+        } else {
+          notice.classList.add('hidden');
+        }
+      } else {
+        notice.classList.remove('hidden');
+      }
+    }
+
+    function buildGuestInvitePayload() {
+      const guestName = document.getElementById('genGuestNameInput').value.trim() || 'Honored Guest';
+      const rawGuestPhone = document.getElementById('genGuestPhoneInput').value.trim();
+      const cleanGuestPhone = sanitizeWhatsAppPhone(rawGuestPhone);
+      const inviteType = document.getElementById('genGuestFamilySelect').value;
+      const inviteDisplay = inviteType === 'family' ? `${guestName} & Family` : guestName;
+
+      const baseUrl = document.getElementById('genHostedBaseUrl').value.trim()
+        || appConfig.defaultGuestBaseUrl
+        || 'https://shehriahmed.github.io/Online-Card/';
+
+      const encodedCfgHash = encodeConfigPayload(appConfig);
+      let finalGuestUrl = baseUrl;
+      try {
+        const u = new URL(baseUrl);
+        u.searchParams.delete('admin');
+        u.searchParams.set('guest', guestName);
+        u.searchParams.set('type', inviteType);
+        if (encodedCfgHash) {
+          u.hash = `c=${encodedCfgHash}`;
+        }
+        finalGuestUrl = u.toString();
+      } catch (e) {
+        const cleanBase = baseUrl.split('#')[0].replace(/([?&])admin=[^&]*(&|$)/g, '$1').replace(/[?&]$/, '');
+        const sep = cleanBase.includes('?') ? '&' : '?';
+        finalGuestUrl = `${cleanBase}${sep}guest=${encodeURIComponent(guestName)}&type=${inviteType}${encodedCfgHash ? '#c=' + encodedCfgHash : ''}`;
+      }
+
+      const coupleTitle = appConfig.weddingMode === 'double'
+        ? `${appConfig.groom1Name} & ${appConfig.bride1Name} and ${appConfig.groom2Name} & ${appConfig.bride2Name}`
+        : `${appConfig.groom1Name} & ${appConfig.bride1Name}`;
+
+      const messageText = [
+        `*Assalam-o-Alaikum ${inviteDisplay}!* ✨`,
+        ``,
+        `We are honored to warmly invite you to the Wedding Ceremony of *${coupleTitle}*.`,
+        `📅 *Date:* ${appConfig.scratchDate} (${appConfig.scratchDay})`,
+        `📍 *Venue:* ${appConfig.venueName}`,
+        ``,
+        `Tap the golden wax seal to open your personalized invitation & confirm RSVP:`,
+        `👉 ${finalGuestUrl}`
+      ].join('\n');
+
+      const encodedMsg = encodeURIComponent(messageText);
+      const whatsappHref = cleanGuestPhone
+        ? `https://wa.me/${cleanGuestPhone}?text=${encodedMsg}`
+        : `https://api.whatsapp.com/send?text=${encodedMsg}`;
+
+      return { guestName, inviteDisplay, finalGuestUrl, messageText, whatsappHref };
+    }
+
+    function refreshWhatsAppInvitePreview() {
+      const payload = buildGuestInvitePayload();
+      document.getElementById('waInviteTextPreview').textContent = payload.messageText;
+      document.getElementById('directWhatsAppInviteAnchor').href = payload.whatsappHref;
+    }
+
+    function handleDirectInviteAnchorClick() {
+      syncInputsToConfig();
+      refreshWhatsAppInvitePreview();
+      showToast('Opening WhatsApp...');
+    }
+
+    function copyGuestInviteMessageAndLink() {
+      syncInputsToConfig();
+      const payload = buildGuestInvitePayload();
+      const temp = document.createElement('textarea');
+      temp.value = payload.messageText;
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand('copy');
+      document.body.removeChild(temp);
+      showToast('Invitation Message & Link Copied!');
+    }
+
+    function previewGuestChipLive() {
+      const guestName = document.getElementById('genGuestNameInput').value.trim() || 'Mr. Ali Raza';
+      const isFamily = document.getElementById('genGuestFamilySelect').value === 'family';
+      const chipLabel = isFamily
+        ? `Specially Invited: ${guestName} & Family`
+        : `Specially Invited: ${guestName}`;
+
+      document.getElementById('envelopeGuestChipText').textContent = chipLabel;
+      document.getElementById('envelopeGuestBadgeWrap').classList.remove('hidden');
+
+      document.getElementById('guestChipText').textContent = chipLabel;
+      document.getElementById('guestWelcomeChip').classList.remove('hidden');
+      document.getElementById('rsvpFullName').value = guestName;
+
+      closeCustomizerStudio();
+      showToast('Animated Guest Name Chip Active!');
+    }
+
+    // 12. RSVP DASHBOARD TABLE & CSV EXPORT
+    function updateRsvpDashboardTable() {
+      const badge = document.getElementById('studioRsvpBadge');
+      if (badge) badge.textContent = rsvpRecords.length;
+
+      const tbody = document.getElementById('adminRsvpTableBody');
+      if (!tbody) return;
+
+      if (rsvpRecords.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="5" class="p-4 text-center text-maroon/60">No RSVP confirmations recorded yet.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = rsvpRecords.map(r => `
+        <tr class="hover:bg-creamWarm/60">
+          <td class="p-3 font-semibold">${escapeHtml(r.fullName)}</td>
+          <td class="p-3">
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${r.status === 'Attending' ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'}">
+              ${escapeHtml(r.status)}
+            </span>
+          </td>
+          <td class="p-3">${r.status === 'Attending' ? `${r.groupType} (${r.totalCount}): ${escapeHtml(r.members.join(', '))}` : '-'}</td>
+          <td class="p-3 max-w-[160px] truncate" title="${escapeHtml(r.message)}">${escapeHtml(r.message || '-')}</td>
+          <td class="p-3 text-right">
+            <button type="button" onclick="deleteRsvpRecord('${r.id}')" class="text-rose-700 hover:underline font-semibold cursor-pointer">Delete</button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function deleteRsvpRecord(id) {
+      rsvpRecords = rsvpRecords.filter(r => r.id !== id);
+      try { localStorage.setItem('luxury_wedding_rsvps_v5', JSON.stringify(rsvpRecords)); } catch (e) {}
+      updateRsvpDashboardTable();
+      showToast('Record removed');
+    }
+
+    function exportRsvpsAsCsv() {
+      const headers = ['Guest Name', 'Contact', 'Status', 'Party Type', 'Total Guests', 'Members List', 'Message', 'Date'];
+      const rows = rsvpRecords.map(r => [
+        `"${(r.fullName || '').replace(/"/g, '""')}"`,
+        `"${(r.email || '').replace(/"/g, '""')}"`,
+        r.status,
+        r.groupType,
+        r.totalCount,
+        `"${(r.members || []).join(', ').replace(/"/g, '""')}"`,
+        `"${(r.message || '').replace(/"/g, '""')}"`,
+        r.date
+      ]);
+      const csv = [headers.join(','), ...rows.map(e => e.join(','))].join('\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `${appConfig.groom1Name}_${appConfig.bride1Name}_RSVPs.csv`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('RSVP CSV Downloaded!');
+    }
+
+    // 13. SAVE CUSTOMIZATIONS & GITHUB PAGES STANDALONE HTML EXPORTER
+    function handlePhotoUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        document.getElementById('cfgPhoto1Url').value = ev.target.result;
+        showToast('Photo loaded! Click Save & Preview.');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function syncInputsToConfig() {
+      appConfig.adminPin = (document.getElementById('cfgAdminPin')?.value || '1234').trim() || '1234';
+      const baseUrlVal = document.getElementById('genHostedBaseUrl')?.value?.trim();
+      if (baseUrlVal) appConfig.defaultGuestBaseUrl = baseUrlVal;
+
+      appConfig.groom1Name = document.getElementById('cfgGroom1Name').value.trim() || 'Groom Name';
+      appConfig.groom1Parents = document.getElementById('cfgGroom1Parents').value.trim();
+      appConfig.groom1Title = document.getElementById('cfgGroom1Title').value.trim();
+      appConfig.bride1Name = document.getElementById('cfgBride1Name').value.trim() || 'Bride Name';
+      appConfig.bride1Parents = document.getElementById('cfgBride1Parents').value.trim();
+      appConfig.bride1Title = document.getElementById('cfgBride1Title').value.trim();
+
+      appConfig.groom2Name = document.getElementById('cfgGroom2Name').value.trim() || 'Second Groom';
+      appConfig.groom2Parents = document.getElementById('cfgGroom2Parents').value.trim();
+      appConfig.groom2Title = document.getElementById('cfgGroom2Title').value.trim();
+      appConfig.bride2Name = document.getElementById('cfgBride2Name').value.trim() || 'Second Bride';
+      appConfig.bride2Parents = document.getElementById('cfgBride2Parents').value.trim();
+      appConfig.bride2Title = document.getElementById('cfgBride2Title').value.trim();
+      appConfig.scratchCouple2Date = document.getElementById('cfgScratchCouple2Date').value.trim();
+      appConfig.photo2Url = document.getElementById('cfgPhoto2Url').value.trim() || embeddedDefaults.photo2Url;
+
+      appConfig.targetDateTime = document.getElementById('cfgTargetDateTime').value || appConfig.targetDateTime;
+      appConfig.scratchDate = document.getElementById('cfgScratchDate').value.trim();
+      appConfig.scratchDay = document.getElementById('cfgScratchDay').value.trim();
+      appConfig.scratchTime = document.getElementById('cfgScratchTime').value.trim();
+      appConfig.photo1Url = document.getElementById('cfgPhoto1Url').value.trim() || embeddedDefaults.photo1Url;
+      appConfig.blessingText = document.getElementById('cfgBlessingText').value.trim();
+
+      appConfig.venueName = document.getElementById('cfgVenueName').value.trim();
+      appConfig.venueMapLink = document.getElementById('cfgVenueMapLink').value.trim();
+      appConfig.venueAddress = document.getElementById('cfgVenueAddress').value.trim();
+      appConfig.dressWomen = document.getElementById('cfgDressWomen').value.trim();
+      appConfig.dressMen = document.getElementById('cfgDressMen').value.trim();
+      appConfig.transportText = document.getElementById('cfgTransportText').value.trim();
+      appConfig.accommodationText = document.getElementById('cfgAccommodationText').value.trim();
+      appConfig.giftsText = document.getElementById('cfgGiftsText').value.trim();
+
+      try { localStorage.setItem('luxury_wedding_cfg_v5', JSON.stringify(appConfig)); } catch (e) {}
+      renderInvitation();
+    }
+
+    function saveAndApplyCustomizations() {
+      syncInputsToConfig();
+      closeCustomizerStudio();
+      showToast('All Changes Saved Permanently!');
+    }
+
+    function resetToDefaults() {
+      appConfig = JSON.parse(JSON.stringify(embeddedDefaults));
+      try { localStorage.removeItem('luxury_wedding_cfg_v5'); } catch (e) {}
+      window.location.hash = '';
+      populateAdminFields();
+      renderInvitation();
+      showToast('Reset to original design!');
+    }
+
+    function downloadGitHubHtml() {
+      if (document.getElementById('customizerStudio').classList.contains('open')) {
+        syncInputsToConfig();
+      }
+
+      const coupleTitle = appConfig.weddingMode === 'double'
+        ? `${appConfig.groom1Name} & ${appConfig.bride1Name} | ${appConfig.groom2Name} & ${appConfig.bride2Name}`
+        : `${appConfig.groom1Name} & ${appConfig.bride1Name}`;
+
+      const ogImg = appConfig.photo1Url.startsWith('http')
+        ? appConfig.photo1Url
+        : 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80';
+
+      const docClone = document.documentElement.cloneNode(true);
+      const scriptTag = docClone.querySelector('#embeddedConfigJson');
+      if (scriptTag) {
+        scriptTag.textContent = '\n' + JSON.stringify(appConfig, null, 2) + '\n';
+      }
+
+      const titleTag = docClone.querySelector('#docTitle');
+      if (titleTag) titleTag.textContent = `${coupleTitle} — Wedding Invitation`;
+
+      const ogTitleTag = docClone.querySelector('#metaOgTitle');
+      if (ogTitleTag) ogTitleTag.setAttribute('content', `${coupleTitle} — You Are Cordially Invited!`);
+
+      const ogDescTag = docClone.querySelector('#metaOgDesc');
+      if (ogDescTag) ogDescTag.setAttribute('content', `Tap the golden wax stamp to open your personalized invitation for ${coupleTitle} (${appConfig.scratchDate}).`);
+
+      const ogImgTag = docClone.querySelector('#metaOgImage');
+      if (ogImgTag) ogImgTag.setAttribute('content', ogImg);
+
+      // Ensure exported HTML starts cleanly with envelope closed, studio closed, and admin hidden for guests
+      const envStage = docClone.querySelector('#envelopeStage');
+      if (envStage) envStage.classList.remove('opening', 'opened');
+      const studioEl = docClone.querySelector('#customizerStudio');
+      if (studioEl) studioEl.classList.remove('open');
+      const adminBarEl = docClone.querySelector('#adminFloatingBar');
+      if (adminBarEl) adminBarEl.classList.add('hidden');
+      const pinModalEl = docClone.querySelector('#adminPinModal');
+      if (pinModalEl) pinModalEl.classList.add('hidden');
+
+      const finalHtml = '<!DOCTYPE html>\n' + docClone.outerHTML;
+      const blob = new Blob([finalHtml], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'index.html';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('index.html downloaded! Ready for GitHub Pages.');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMsg').textContent = msg;
+      toast.classList.remove('opacity-0');
+      setTimeout(() => toast.classList.add('opacity-0'), 3000);
+    }
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+  </script>
+</body>
+</html>
